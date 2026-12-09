@@ -4,7 +4,7 @@
  * it matches nothing, so an upstream change breaks the build instead of
  * producing a broken bundle.
  */
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import path from 'node:path'
 import type { Plugin } from 'rolldown'
@@ -12,6 +12,31 @@ import { isRecord } from '../src/utilities/is-record.ts'
 import { readJson } from '../src/utilities/read-json.ts'
 
 const require = createRequire(import.meta.url)
+
+/**
+ * The folder holding `name`'s package.json, climbing from its entry point: the
+ * entry may sit in a build folder (unicorn's `dist/index.js`) and `exports` may
+ * hide `package.json`.
+ */
+const packageRoot = (name: string): string => {
+  for (
+    let directory = path.dirname(require.resolve(name));
+    directory !== path.dirname(directory);
+    directory = path.dirname(directory)
+  ) {
+    const manifest = path.join(directory, 'package.json')
+
+    if (existsSync(manifest)) {
+      const content = readJson(manifest)
+
+      if (isRecord(content) && content.name === name) {
+        return directory
+      }
+    }
+  }
+
+  throw new Error(`${name} has no package.json above its entry point`)
+}
 
 const packageMeta = (name: string): string => {
   const manifest = readJson(require.resolve(`${name}/package.json`))
@@ -116,11 +141,13 @@ export const residualPlugin = (): Plugin => ({
     return null
   },
   resolveId(source, importer) {
-    // unicorn's `name-replacements` is reached through the package's exports-less rules directory
+    // unicorn's `name-replacements` is reached through the rules directory at the package root,
+    // which the package's `exports` leave out
     if (source.startsWith('eslint-plugin-unicorn/rules/')) {
-      return require
-        .resolve('eslint-plugin-unicorn')
-        .replace(/index\.js$/, source.slice('eslint-plugin-unicorn/'.length))
+      return path.join(
+        packageRoot('eslint-plugin-unicorn'),
+        source.slice('eslint-plugin-unicorn/'.length),
+      )
     }
 
     // browserslist data is only read by rules this package never bundles

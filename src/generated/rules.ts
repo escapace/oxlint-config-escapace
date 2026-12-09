@@ -132,7 +132,6 @@ import type { RuleStylisticCurlyNewlineOptions } from './rule-options/rule-styli
 import type { RuleStylisticDotLocationOptions } from './rule-options/rule-stylistic-dot-location-options.ts'
 import type { RuleStylisticEolLastOptions } from './rule-options/rule-stylistic-eol-last-options.ts'
 import type { RuleStylisticExpJsxPropsStyleOptions } from './rule-options/rule-stylistic-exp-jsx-props-style-options.ts'
-import type { RuleStylisticExpListStyleOptions } from './rule-options/rule-stylistic-exp-list-style-options.ts'
 import type { RuleStylisticFunctionCallArgumentNewlineOptions } from './rule-options/rule-stylistic-function-call-argument-newline-options.ts'
 import type { RuleStylisticFunctionCallSpacingOptions } from './rule-options/rule-stylistic-function-call-spacing-options.ts'
 import type { RuleStylisticFunctionParenNewlineOptions } from './rule-options/rule-stylistic-function-paren-newline-options.ts'
@@ -149,8 +148,6 @@ import type { RuleStylisticJsxCurlySpacingOptions } from './rule-options/rule-st
 import type { RuleStylisticJsxEqualsSpacingOptions } from './rule-options/rule-stylistic-jsx-equals-spacing-options.ts'
 import type { RuleStylisticJsxFirstPropNewLineOptions } from './rule-options/rule-stylistic-jsx-first-prop-new-line-options.ts'
 import type { RuleStylisticJsxFunctionCallNewlineOptions } from './rule-options/rule-stylistic-jsx-function-call-newline-options.ts'
-import type { RuleStylisticJsxIndentPrimaryOptions } from './rule-options/rule-stylistic-jsx-indent-primary-options.ts'
-import type { RuleStylisticJsxIndentSecondaryOptions } from './rule-options/rule-stylistic-jsx-indent-secondary-options.ts'
 import type { RuleStylisticJsxIndentPropsOptions } from './rule-options/rule-stylistic-jsx-indent-props-options.ts'
 import type { RuleStylisticJsxMaxPropsPerLineOptions } from './rule-options/rule-stylistic-jsx-max-props-per-line-options.ts'
 import type { RuleStylisticJsxNewlineOptions } from './rule-options/rule-stylistic-jsx-newline-options.ts'
@@ -158,7 +155,6 @@ import type { RuleStylisticJsxOneExpressionPerLineOptions } from './rule-options
 import type { RuleStylisticJsxPascalCaseOptions } from './rule-options/rule-stylistic-jsx-pascal-case-options.ts'
 import type { RuleStylisticJsxQuotesOptions } from './rule-options/rule-stylistic-jsx-quotes-options.ts'
 import type { RuleStylisticJsxSelfClosingCompOptions } from './rule-options/rule-stylistic-jsx-self-closing-comp-options.ts'
-import type { RuleStylisticJsxSortPropsOptions } from './rule-options/rule-stylistic-jsx-sort-props-options.ts'
 import type { RuleStylisticJsxTagSpacingOptions } from './rule-options/rule-stylistic-jsx-tag-spacing-options.ts'
 import type { RuleStylisticJsxWrapMultilinesOptions } from './rule-options/rule-stylistic-jsx-wrap-multilines-options.ts'
 import type { RuleStylisticKeySpacingOptions } from './rule-options/rule-stylistic-key-spacing-options.ts'
@@ -168,6 +164,7 @@ import type { RuleStylisticLinebreakStyleOptions } from './rule-options/rule-sty
 import type { RuleStylisticLinesAroundCommentOptions } from './rule-options/rule-stylistic-lines-around-comment-options.ts'
 import type { RuleStylisticLinesBetweenClassMembersPrimaryOptions } from './rule-options/rule-stylistic-lines-between-class-members-primary-options.ts'
 import type { RuleStylisticLinesBetweenClassMembersSecondaryOptions } from './rule-options/rule-stylistic-lines-between-class-members-secondary-options.ts'
+import type { RuleStylisticListStyleOptions } from './rule-options/rule-stylistic-list-style-options.ts'
 import type { RuleStylisticMaxLenPrimaryOptions } from './rule-options/rule-stylistic-max-len-primary-options.ts'
 import type { RuleStylisticMaxLenSecondaryOptions } from './rule-options/rule-stylistic-max-len-secondary-options.ts'
 import type { RuleStylisticMaxLenTertiaryOptions } from './rule-options/rule-stylistic-max-len-tertiary-options.ts'
@@ -217,6 +214,7 @@ import type { RuleStylisticSwitchColonSpacingOptions } from './rule-options/rule
 import type { RuleStylisticTemplateCurlySpacingOptions } from './rule-options/rule-stylistic-template-curly-spacing-options.ts'
 import type { RuleStylisticTemplateTagSpacingOptions } from './rule-options/rule-stylistic-template-tag-spacing-options.ts'
 import type { RuleStylisticTypeAnnotationSpacingOptions } from './rule-options/rule-stylistic-type-annotation-spacing-options.ts'
+import type { RuleStylisticTypeGenericSpacingOptions } from './rule-options/rule-stylistic-type-generic-spacing-options.ts'
 import type { RuleStylisticWrapIifePrimaryOptions } from './rule-options/rule-stylistic-wrap-iife-primary-options.ts'
 import type { RuleStylisticWrapIifeSecondaryOptions } from './rule-options/rule-stylistic-wrap-iife-secondary-options.ts'
 import type { RuleStylisticYieldStarSpacingOptions } from './rule-options/rule-stylistic-yield-star-spacing-options.ts'
@@ -301,6 +299,7 @@ import type { RuleVueHtmlSelfClosingOptions } from './rule-options/rule-vue-html
 import type { RuleVueKeySpacingOptions } from './rule-options/rule-vue-key-spacing-options.ts'
 import type { RuleVueKeywordSpacingOptions } from './rule-options/rule-vue-keyword-spacing-options.ts'
 import type { RuleVueMatchComponentFileNameOptions } from './rule-options/rule-vue-match-component-file-name-options.ts'
+import type { RuleVueMatchComponentImportNameOptions } from './rule-options/rule-vue-match-component-import-name-options.ts'
 import type { RuleVueMaxAttributesPerLineOptions } from './rule-options/rule-vue-max-attributes-per-line-options.ts'
 import type { RuleVueMaxLenPrimaryOptions } from './rule-options/rule-vue-max-len-primary-options.ts'
 import type { RuleVueMaxLenSecondaryOptions } from './rule-options/rule-vue-max-len-secondary-options.ts'
@@ -318,6 +317,7 @@ import type { RuleVueNoBooleanDefaultOptions } from './rule-options/rule-vue-no-
 import type { RuleVueNoChildContentOptions } from './rule-options/rule-vue-no-child-content-options.ts'
 import type { RuleVueNoConsoleOptions } from './rule-options/rule-vue-no-console-options.ts'
 import type { RuleVueNoConstantConditionOptions } from './rule-options/rule-vue-no-constant-condition-options.ts'
+import type { RuleVueNoDeprecatedHtmlElementsOptions } from './rule-options/rule-vue-no-deprecated-html-elements-options.ts'
 import type { RuleVueNoDeprecatedRouterLinkTagPropOptions } from './rule-options/rule-vue-no-deprecated-router-link-tag-prop-options.ts'
 import type { RuleVueNoDeprecatedSlotAttributeOptions } from './rule-options/rule-vue-no-deprecated-slot-attribute-options.ts'
 import type { RuleVueNoDuplicateAttrInheritanceOptions } from './rule-options/rule-vue-no-duplicate-attr-inheritance-options.ts'
@@ -376,6 +376,7 @@ import type { RuleVuePreferTrueAttributeShorthandSecondaryOptions } from './rule
 import type { RuleVueQuotePropsOptions } from './rule-options/rule-vue-quote-props-options.ts'
 import type { RuleVueRequireExplicitEmitsOptions } from './rule-options/rule-vue-require-explicit-emits-options.ts'
 import type { RuleVueRequireMacroVariableNameOptions } from './rule-options/rule-vue-require-macro-variable-name-options.ts'
+import type { RuleVueRequireNamePropertyOptions } from './rule-options/rule-vue-require-name-property-options.ts'
 import type { RuleVueRequirePropCommentOptions } from './rule-options/rule-vue-require-prop-comment-options.ts'
 import type { RuleVueRequireToggleInsideTransitionOptions } from './rule-options/rule-vue-require-toggle-inside-transition-options.ts'
 import type { RuleVueRestrictedComponentNamesOptions } from './rule-options/rule-vue-restricted-component-names-options.ts'
@@ -420,6 +421,7 @@ import type { RuleYamlIndentPrimaryOptions } from './rule-options/rule-yaml-inde
 import type { RuleYamlIndentSecondaryOptions } from './rule-options/rule-yaml-indent-secondary-options.ts'
 import type { RuleYamlKeyNameCasingOptions } from './rule-options/rule-yaml-key-name-casing-options.ts'
 import type { RuleYamlKeySpacingOptions } from './rule-options/rule-yaml-key-spacing-options.ts'
+import type { RuleYamlMaxLenOptions } from './rule-options/rule-yaml-max-len-options.ts'
 import type { RuleYamlNoIrregularWhitespaceOptions } from './rule-options/rule-yaml-no-irregular-whitespace-options.ts'
 import type { RuleYamlNoMultipleEmptyLinesOptions } from './rule-options/rule-yaml-no-multiple-empty-lines-options.ts'
 import type { RuleYamlNoTrailingSpacesOptions } from './rule-options/rule-yaml-no-trailing-spaces-options.ts'
@@ -838,7 +840,7 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
   /**
    * enforce replacements for variable property and filenames
    *
-   * https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v79.0.0/docs/rules/name-replacements.md
+   * https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v80.0.0/docs/rules/name-replacements.md
    */
   'escapace/name-replacements'?: RuleEntryInput<
     RuleOptionsInput<RuleEscapaceNameReplacementsOptions>
@@ -1162,6 +1164,22 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
   'jest/padding-around-after-all-blocks'?: NativeRuleEntryInput<
     NativeRules['jest/padding-around-after-all-blocks']
   >
+  'jest/padding-around-after-each-blocks'?: NativeRuleEntryInput<
+    NativeRules['jest/padding-around-after-each-blocks']
+  >
+  'jest/padding-around-all'?: NativeRuleEntryInput<NativeRules['jest/padding-around-all']>
+  'jest/padding-around-before-all-blocks'?: NativeRuleEntryInput<
+    NativeRules['jest/padding-around-before-all-blocks']
+  >
+  'jest/padding-around-before-each-blocks'?: NativeRuleEntryInput<
+    NativeRules['jest/padding-around-before-each-blocks']
+  >
+  'jest/padding-around-describe-blocks'?: NativeRuleEntryInput<
+    NativeRules['jest/padding-around-describe-blocks']
+  >
+  'jest/padding-around-expect-groups'?: NativeRuleEntryInput<
+    NativeRules['jest/padding-around-expect-groups']
+  >
   'jest/padding-around-test-blocks'?: NativeRuleEntryInput<
     NativeRules['jest/padding-around-test-blocks']
   >
@@ -1239,6 +1257,9 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
     NativeRules['jsdoc/require-returns-description']
   >
   'jsdoc/require-returns-type'?: NativeRuleEntryInput<NativeRules['jsdoc/require-returns-type']>
+  'jsdoc/require-template-description'?: NativeRuleEntryInput<
+    NativeRules['jsdoc/require-template-description']
+  >
   'jsdoc/require-throws-description'?: NativeRuleEntryInput<
     NativeRules['jsdoc/require-throws-description']
   >
@@ -2797,12 +2818,6 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    */
   'stylistic/exp-jsx-props-style'?: RuleEntryInput<[RuleStylisticExpJsxPropsStyleOptions?]>
   /**
-   * enforce consistent spacing and line break styles inside brackets
-   *
-   * https://eslint.style/rules/list-style
-   */
-  'stylistic/exp-list-style'?: RuleEntryInput<[RuleStylisticExpListStyleOptions?]>
-  /**
    * enforce line breaks between arguments of a function call
    *
    * https://eslint.style/rules/function-call-argument-newline
@@ -2917,14 +2932,6 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
     [RuleStylisticJsxFunctionCallNewlineOptions?]
   >
   /**
-   * enforce jsx indentation deprecated use `indent` rule instead
-   *
-   * https://eslint.style/rules/jsx-indent
-   */
-  'stylistic/jsx-indent'?: RuleEntryInput<
-    [RuleStylisticJsxIndentPrimaryOptions?, RuleStylisticJsxIndentSecondaryOptions?]
-  >
-  /**
    * enforce props indentation in jsx
    *
    * https://eslint.style/rules/jsx-indent-props
@@ -2957,12 +2964,6 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    */
   'stylistic/jsx-pascal-case'?: RuleEntryInput<[RuleStylisticJsxPascalCaseOptions?]>
   /**
-   * disallow multiple spaces between inline jsx props deprecated use `no multi spaces` rule instead
-   *
-   * https://eslint.style/rules/jsx-props-no-multi-spaces
-   */
-  'stylistic/jsx-props-no-multi-spaces'?: RuleEntryInput<[]>
-  /**
    * enforce the consistent use of either double or single quotes in jsx attributes
    *
    * https://eslint.style/rules/jsx-quotes
@@ -2975,11 +2976,17 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    */
   'stylistic/jsx-self-closing-comp'?: RuleEntryInput<[RuleStylisticJsxSelfClosingCompOptions?]>
   /**
-   * enforce props alphabetical sorting
+   * enforce shorthand for boolean jsx attributes
    *
-   * https://eslint.style/rules/jsx-sort-props
+   * https://eslint.style/rules/jsx-shorthand-boolean
    */
-  'stylistic/jsx-sort-props'?: RuleEntryInput<[RuleStylisticJsxSortPropsOptions?]>
+  'stylistic/jsx-shorthand-boolean'?: RuleEntryInput<[]>
+  /**
+   * enforce shorthand fragment syntax
+   *
+   * https://eslint.style/rules/jsx-shorthand-fragment
+   */
+  'stylistic/jsx-shorthand-fragment'?: RuleEntryInput<[]>
   /**
    * enforce whitespace in and around the jsx opening and closing brackets
    *
@@ -3033,6 +3040,12 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
       RuleStylisticLinesBetweenClassMembersSecondaryOptions?,
     ]
   >
+  /**
+   * enforce consistent spacing and line break styles inside brackets
+   *
+   * https://eslint.style/rules/list-style
+   */
+  'stylistic/list-style'?: RuleEntryInput<[RuleStylisticListStyleOptions?]>
   /**
    * enforce a maximum line length
    *
@@ -3328,7 +3341,7 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    *
    * https://eslint.style/rules/type-generic-spacing
    */
-  'stylistic/type-generic-spacing'?: RuleEntryInput<[]>
+  'stylistic/type-generic-spacing'?: RuleEntryInput<[RuleStylisticTypeGenericSpacingOptions?]>
   /**
    * expect space before the type declaration in the named tuple
    *
@@ -3682,6 +3695,9 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
     NativeRules['typescript/no-unsafe-assignment']
   >
   'typescript/no-unsafe-call'?: NativeRuleEntryInput<NativeRules['typescript/no-unsafe-call']>
+  'typescript/no-unsafe-class-instance-assignment'?: NativeRuleEntryInput<
+    NativeRules['typescript/no-unsafe-class-instance-assignment']
+  >
   'typescript/no-unsafe-declaration-merging'?: NativeRuleEntryInput<
     NativeRules['typescript/no-unsafe-declaration-merging']
   >
@@ -4140,6 +4156,22 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
   >
   'vitest/padding-around-after-all-blocks'?: NativeRuleEntryInput<
     NativeRules['vitest/padding-around-after-all-blocks']
+  >
+  'vitest/padding-around-after-each-blocks'?: NativeRuleEntryInput<
+    NativeRules['vitest/padding-around-after-each-blocks']
+  >
+  'vitest/padding-around-all'?: NativeRuleEntryInput<NativeRules['vitest/padding-around-all']>
+  'vitest/padding-around-before-all-blocks'?: NativeRuleEntryInput<
+    NativeRules['vitest/padding-around-before-all-blocks']
+  >
+  'vitest/padding-around-before-each-blocks'?: NativeRuleEntryInput<
+    NativeRules['vitest/padding-around-before-each-blocks']
+  >
+  'vitest/padding-around-describe-blocks'?: NativeRuleEntryInput<
+    NativeRules['vitest/padding-around-describe-blocks']
+  >
+  'vitest/padding-around-expect-groups'?: NativeRuleEntryInput<
+    NativeRules['vitest/padding-around-expect-groups']
   >
   'vitest/padding-around-test-blocks'?: NativeRuleEntryInput<
     NativeRules['vitest/padding-around-test-blocks']
@@ -4606,7 +4638,7 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    *
    * https://eslint.vuejs.org/rules/match-component-import-name.html
    */
-  'vue/match-component-import-name'?: RuleEntryInput<[]>
+  'vue/match-component-import-name'?: RuleEntryInput<[RuleVueMatchComponentImportNameOptions?]>
   /**
    * enforce the maximum number of attributes per line
    *
@@ -4768,6 +4800,12 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    * https://eslint.vuejs.org/rules/no-deprecated-html-element-is.html
    */
   'vue/no-deprecated-html-element-is'?: RuleEntryInput<[]>
+  /**
+   * disallow using deprecated html elements
+   *
+   * https://eslint.vuejs.org/rules/no-deprecated-html-elements.html
+   */
+  'vue/no-deprecated-html-elements'?: RuleEntryInput<[RuleVueNoDeprecatedHtmlElementsOptions?]>
   /**
    * disallow using deprecated `inline template` attribute in vue js
    *
@@ -5446,7 +5484,7 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    *
    * https://eslint.vuejs.org/rules/require-name-property.html
    */
-  'vue/require-name-property'?: RuleEntryInput<[]>
+  'vue/require-name-property'?: RuleEntryInput<[RuleVueRequireNamePropertyOptions?]>
   /**
    * require props to have a comment
    *
@@ -5845,6 +5883,12 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    * https://ota-meshi.github.io/eslint-plugin-yml/rules/key-spacing.html
    */
   'yaml/key-spacing'?: RuleEntryInput<[RuleYamlKeySpacingOptions?]>
+  /**
+   * enforce a maximum line length
+   *
+   * https://ota-meshi.github.io/eslint-plugin-yml/rules/max-len.html
+   */
+  'yaml/max-len'?: RuleEntryInput<[RuleYamlMaxLenOptions?]>
   /**
    * disallow boolean mapping keys
    *

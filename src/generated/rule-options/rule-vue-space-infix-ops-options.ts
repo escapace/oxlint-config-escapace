@@ -5,6 +5,7 @@
  * https://eslint.vuejs.org/rules/space-infix-ops.html
  */
 export interface RuleVueSpaceInfixOpsOptions {
+  ignoreOperators?: string[]
   ignoreTypes?: boolean
   int32Hint?: boolean
 }

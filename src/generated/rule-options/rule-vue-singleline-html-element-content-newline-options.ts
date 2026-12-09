@@ -6,6 +6,7 @@
  */
 export interface RuleVueSinglelineHtmlElementContentNewlineOptions {
   externalIgnores?: string[]
+  ignoreComments?: boolean
   ignores?: string[]
   ignoreWhenEmpty?: boolean
   ignoreWhenNoAttributes?: boolean

@@ -7,13 +7,15 @@ export type OverrideConfig = 'off' | BaseConfig
  * https://eslint.style/rules/list-style
  */
 export interface BaseConfig {
-  multiline?: MultiLineConfig
+  empty?: 'always' | 'ignore' | 'never'
+  multiLine?: MultiLineConfig
   singleLine?: SingleLineConfig
 }
 export interface MultiLineConfig {
   minItems?: number
 }
-export interface RuleStylisticExpListStyleOptions {
+export interface RuleStylisticListStyleOptions {
+  empty?: 'always' | 'ignore' | 'never'
   multiLine?: MultiLineConfig
   overrides?: {
     '()'?: OverrideConfig

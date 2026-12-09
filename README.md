@@ -5,7 +5,7 @@ The shared lint configuration for escapace projects. [Oxlint](https://oxc.rs/doc
 ## Requirements
 
 - Node.js 22.18 or later.
-- Oxlint 1.90 or later, oxlint-tsgolint 7.0.2005 or later and ESLint 10.
+- Oxlint 1.96 or later, oxlint-tsgolint 7.0.2009 or later and ESLint 10.
 - For type-aware rules, a `tsconfig.json` that TypeScript 7 accepts.
 - For TypeScript, imports of `.ts` files allowed: `allowImportingTsExtensions` with `noEmit` or `emitDeclarationOnly`, or `rewriteRelativeImportExtensions` when `tsc` emits JavaScript. Without either, see [relative imports](#configure).
 - For Astro, Astro 7.3 or later, which installs the compiler ESLint parses templates with. With an older Astro, add `@astrojs/compiler-rs` 0.4 or 0.5.

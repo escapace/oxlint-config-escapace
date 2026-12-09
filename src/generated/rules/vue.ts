@@ -128,6 +128,7 @@ export const rules: RuleTable = {
   'vue/no-deprecated-filter': 'error',
   'vue/no-deprecated-functional-template': 'error',
   'vue/no-deprecated-html-element-is': 'error',
+  'vue/no-deprecated-html-elements': 'error',
   'vue/no-deprecated-inline-template': 'error',
   'vue/no-deprecated-model-definition': 'error',
   'vue/no-deprecated-props-default-this': 'error',

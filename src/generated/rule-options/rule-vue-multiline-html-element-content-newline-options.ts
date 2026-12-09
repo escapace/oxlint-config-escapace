@@ -6,6 +6,7 @@
  */
 export interface RuleVueMultilineHtmlElementContentNewlineOptions {
   allowEmptyLines?: boolean
+  ignoreComments?: boolean
   ignores?: string[]
   ignoreWhenEmpty?: boolean
 }

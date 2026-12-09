@@ -7,7 +7,6 @@
 export type RuleStylisticLineCommentPositionOptions =
   | {
       applyDefaultIgnorePatterns?: boolean
-      applyDefaultPatterns?: boolean
       ignorePattern?: string
       position?: 'above' | 'beside'
     }

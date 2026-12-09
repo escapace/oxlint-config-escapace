@@ -4,4 +4,4 @@
  *
  * https://eslint.style/rules/no-mixed-spaces-and-tabs
  */
-export type RuleStylisticNoMixedSpacesAndTabsOptions = boolean | 'smart-tabs'
+export type RuleStylisticNoMixedSpacesAndTabsOptions = 'smart-tabs'

@@ -77,185 +77,186 @@ import vueRule73 from 'eslint-plugin-vue/dist/rules/no-deprecated-events-api.js'
 import vueRule74 from 'eslint-plugin-vue/dist/rules/no-deprecated-filter.js'
 import vueRule75 from 'eslint-plugin-vue/dist/rules/no-deprecated-functional-template.js'
 import vueRule76 from 'eslint-plugin-vue/dist/rules/no-deprecated-html-element-is.js'
-import vueRule77 from 'eslint-plugin-vue/dist/rules/no-deprecated-inline-template.js'
-import vueRule78 from 'eslint-plugin-vue/dist/rules/no-deprecated-model-definition.js'
-import vueRule79 from 'eslint-plugin-vue/dist/rules/no-deprecated-props-default-this.js'
-import vueRule80 from 'eslint-plugin-vue/dist/rules/no-deprecated-router-link-tag-prop.js'
-import vueRule81 from 'eslint-plugin-vue/dist/rules/no-deprecated-scope-attribute.js'
-import vueRule82 from 'eslint-plugin-vue/dist/rules/no-deprecated-slot-attribute.js'
-import vueRule83 from 'eslint-plugin-vue/dist/rules/no-deprecated-slot-scope-attribute.js'
-import vueRule84 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-bind-sync.js'
-import vueRule85 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-is.js'
-import vueRule86 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-on-native-modifier.js'
-import vueRule87 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-on-number-modifiers.js'
-import vueRule88 from 'eslint-plugin-vue/dist/rules/no-deprecated-vue-config-keycodes.js'
-import vueRule89 from 'eslint-plugin-vue/dist/rules/no-dupe-keys.js'
-import vueRule90 from 'eslint-plugin-vue/dist/rules/no-dupe-v-else-if.js'
-import vueRule91 from 'eslint-plugin-vue/dist/rules/no-duplicate-attr-inheritance.js'
-import vueRule92 from 'eslint-plugin-vue/dist/rules/no-duplicate-attributes.js'
-import vueRule93 from 'eslint-plugin-vue/dist/rules/no-duplicate-class-names.js'
-import vueRule94 from 'eslint-plugin-vue/dist/rules/no-empty-component-block.js'
-import vueRule95 from 'eslint-plugin-vue/dist/rules/no-empty-pattern.js'
-import vueRule96 from 'eslint-plugin-vue/dist/rules/no-export-in-script-setup.js'
-import vueRule97 from 'eslint-plugin-vue/dist/rules/no-expose-after-await.js'
-import vueRule98 from 'eslint-plugin-vue/dist/rules/no-extra-parens.js'
-import vueRule99 from 'eslint-plugin-vue/dist/rules/no-implicit-coercion.js'
-import vueRule100 from 'eslint-plugin-vue/dist/rules/no-import-compiler-macros.js'
-import vueRule101 from 'eslint-plugin-vue/dist/rules/no-irregular-whitespace.js'
-import vueRule102 from 'eslint-plugin-vue/dist/rules/no-lifecycle-after-await.js'
-import vueRule103 from 'eslint-plugin-vue/dist/rules/no-literals-in-template.js'
-import vueRule104 from 'eslint-plugin-vue/dist/rules/no-lone-template.js'
-import vueRule105 from 'eslint-plugin-vue/dist/rules/no-loss-of-precision.js'
-import vueRule106 from 'eslint-plugin-vue/dist/rules/no-multi-spaces.js'
-import vueRule107 from 'eslint-plugin-vue/dist/rules/no-multiple-objects-in-class.js'
-import vueRule108 from 'eslint-plugin-vue/dist/rules/no-multiple-slot-args.js'
-import vueRule109 from 'eslint-plugin-vue/dist/rules/no-multiple-template-root.js'
-import vueRule110 from 'eslint-plugin-vue/dist/rules/no-mutating-props.js'
-import vueRule111 from 'eslint-plugin-vue/dist/rules/no-negated-condition.js'
-import vueRule112 from 'eslint-plugin-vue/dist/rules/no-negated-v-if-condition.js'
-import vueRule113 from 'eslint-plugin-vue/dist/rules/no-parsing-error.js'
-import vueRule114 from 'eslint-plugin-vue/dist/rules/no-potential-component-option-typo.js'
-import vueRule115 from 'eslint-plugin-vue/dist/rules/no-props-shadow.js'
-import vueRule116 from 'eslint-plugin-vue/dist/rules/no-ref-as-operand.js'
-import vueRule117 from 'eslint-plugin-vue/dist/rules/no-ref-object-reactivity-loss.js'
-import vueRule118 from 'eslint-plugin-vue/dist/rules/no-required-prop-with-default.js'
-import vueRule119 from 'eslint-plugin-vue/dist/rules/no-reserved-component-names.js'
-import vueRule120 from 'eslint-plugin-vue/dist/rules/no-reserved-keys.js'
-import vueRule121 from 'eslint-plugin-vue/dist/rules/no-reserved-props.js'
-import vueRule122 from 'eslint-plugin-vue/dist/rules/no-restricted-block.js'
-import vueRule123 from 'eslint-plugin-vue/dist/rules/no-restricted-call-after-await.js'
-import vueRule124 from 'eslint-plugin-vue/dist/rules/no-restricted-class.js'
-import vueRule125 from 'eslint-plugin-vue/dist/rules/no-restricted-component-names.js'
-import vueRule126 from 'eslint-plugin-vue/dist/rules/no-restricted-component-options.js'
-import vueRule127 from 'eslint-plugin-vue/dist/rules/no-restricted-custom-event.js'
-import vueRule128 from 'eslint-plugin-vue/dist/rules/no-restricted-html-elements.js'
-import vueRule129 from 'eslint-plugin-vue/dist/rules/no-restricted-props.js'
-import vueRule130 from 'eslint-plugin-vue/dist/rules/no-restricted-static-attribute.js'
-import vueRule131 from 'eslint-plugin-vue/dist/rules/no-restricted-syntax.js'
-import vueRule132 from 'eslint-plugin-vue/dist/rules/no-restricted-v-bind.js'
-import vueRule133 from 'eslint-plugin-vue/dist/rules/no-restricted-v-on.js'
-import vueRule134 from 'eslint-plugin-vue/dist/rules/no-root-v-if.js'
-import vueRule135 from 'eslint-plugin-vue/dist/rules/no-setup-props-reactivity-loss.js'
-import vueRule136 from 'eslint-plugin-vue/dist/rules/no-shadow-native-events.js'
-import vueRule137 from 'eslint-plugin-vue/dist/rules/no-shared-component-data.js'
-import vueRule138 from 'eslint-plugin-vue/dist/rules/no-side-effects-in-computed-properties.js'
-import vueRule139 from 'eslint-plugin-vue/dist/rules/no-spaces-around-equal-signs-in-attribute.js'
-import vueRule140 from 'eslint-plugin-vue/dist/rules/no-sparse-arrays.js'
-import vueRule141 from 'eslint-plugin-vue/dist/rules/no-static-inline-styles.js'
-import vueRule142 from 'eslint-plugin-vue/dist/rules/no-template-key.js'
-import vueRule143 from 'eslint-plugin-vue/dist/rules/no-template-shadow.js'
-import vueRule144 from 'eslint-plugin-vue/dist/rules/no-template-target-blank.js'
-import vueRule145 from 'eslint-plugin-vue/dist/rules/no-textarea-mustache.js'
-import vueRule146 from 'eslint-plugin-vue/dist/rules/no-this-in-before-route-enter.js'
-import vueRule147 from 'eslint-plugin-vue/dist/rules/no-undef-components.js'
-import vueRule148 from 'eslint-plugin-vue/dist/rules/no-undef-directives.js'
-import vueRule149 from 'eslint-plugin-vue/dist/rules/no-undef-properties.js'
-import vueRule150 from 'eslint-plugin-vue/dist/rules/no-unsupported-features.js'
-import vueRule151 from 'eslint-plugin-vue/dist/rules/no-unused-components.js'
-import vueRule152 from 'eslint-plugin-vue/dist/rules/no-unused-emit-declarations.js'
-import vueRule153 from 'eslint-plugin-vue/dist/rules/no-unused-properties.js'
-import vueRule154 from 'eslint-plugin-vue/dist/rules/no-unused-refs.js'
-import vueRule155 from 'eslint-plugin-vue/dist/rules/no-unused-vars.js'
-import vueRule156 from 'eslint-plugin-vue/dist/rules/no-use-computed-property-like-method.js'
-import vueRule157 from 'eslint-plugin-vue/dist/rules/no-use-v-else-with-v-for.js'
-import vueRule158 from 'eslint-plugin-vue/dist/rules/no-use-v-if-with-v-for.js'
-import vueRule159 from 'eslint-plugin-vue/dist/rules/no-useless-concat.js'
-import vueRule160 from 'eslint-plugin-vue/dist/rules/no-useless-mustaches.js'
-import vueRule161 from 'eslint-plugin-vue/dist/rules/no-useless-template-attributes.js'
-import vueRule162 from 'eslint-plugin-vue/dist/rules/no-useless-v-bind.js'
-import vueRule163 from 'eslint-plugin-vue/dist/rules/no-v-for-template-key.js'
-import vueRule164 from 'eslint-plugin-vue/dist/rules/no-v-for-template-key-on-child.js'
-import vueRule165 from 'eslint-plugin-vue/dist/rules/no-v-html.js'
-import vueRule166 from 'eslint-plugin-vue/dist/rules/no-v-model-argument.js'
-import vueRule167 from 'eslint-plugin-vue/dist/rules/no-v-text.js'
-import vueRule168 from 'eslint-plugin-vue/dist/rules/no-v-text-v-html-on-component.js'
-import vueRule169 from 'eslint-plugin-vue/dist/rules/no-watch-after-await.js'
-import vueRule170 from 'eslint-plugin-vue/dist/rules/object-curly-newline.js'
-import vueRule171 from 'eslint-plugin-vue/dist/rules/object-curly-spacing.js'
-import vueRule172 from 'eslint-plugin-vue/dist/rules/object-property-newline.js'
-import vueRule173 from 'eslint-plugin-vue/dist/rules/object-shorthand.js'
-import vueRule174 from 'eslint-plugin-vue/dist/rules/one-component-per-file.js'
-import vueRule175 from 'eslint-plugin-vue/dist/rules/operator-linebreak.js'
-import vueRule176 from 'eslint-plugin-vue/dist/rules/order-in-components.js'
-import vueRule177 from 'eslint-plugin-vue/dist/rules/padding-line-between-blocks.js'
-import vueRule178 from 'eslint-plugin-vue/dist/rules/padding-line-between-tags.js'
-import vueRule179 from 'eslint-plugin-vue/dist/rules/padding-lines-in-component-definition.js'
-import vueRule180 from 'eslint-plugin-vue/dist/rules/prefer-define-options.js'
-import vueRule181 from 'eslint-plugin-vue/dist/rules/prefer-import-from-vue.js'
-import vueRule182 from 'eslint-plugin-vue/dist/rules/prefer-prop-type-boolean-first.js'
-import vueRule183 from 'eslint-plugin-vue/dist/rules/prefer-separate-static-class.js'
-import vueRule184 from 'eslint-plugin-vue/dist/rules/prefer-single-event-payload.js'
-import vueRule185 from 'eslint-plugin-vue/dist/rules/prefer-template.js'
-import vueRule186 from 'eslint-plugin-vue/dist/rules/prefer-true-attribute-shorthand.js'
-import vueRule187 from 'eslint-plugin-vue/dist/rules/prefer-use-template-ref.js'
-import vueRule188 from 'eslint-plugin-vue/dist/rules/prefer-v-model.js'
-import vueRule189 from 'eslint-plugin-vue/dist/rules/prop-name-casing.js'
-import vueRule190 from 'eslint-plugin-vue/dist/rules/quote-props.js'
-import vueRule191 from 'eslint-plugin-vue/dist/rules/require-component-is.js'
-import vueRule192 from 'eslint-plugin-vue/dist/rules/require-default-export.js'
-import vueRule193 from 'eslint-plugin-vue/dist/rules/require-default-prop.js'
-import vueRule194 from 'eslint-plugin-vue/dist/rules/require-direct-export.js'
-import vueRule195 from 'eslint-plugin-vue/dist/rules/require-emit-validator.js'
-import vueRule196 from 'eslint-plugin-vue/dist/rules/require-explicit-emits.js'
-import vueRule197 from 'eslint-plugin-vue/dist/rules/require-explicit-slots.js'
-import vueRule198 from 'eslint-plugin-vue/dist/rules/require-expose.js'
-import vueRule199 from 'eslint-plugin-vue/dist/rules/require-macro-variable-name.js'
-import vueRule200 from 'eslint-plugin-vue/dist/rules/require-name-property.js'
-import vueRule201 from 'eslint-plugin-vue/dist/rules/require-prop-comment.js'
-import vueRule202 from 'eslint-plugin-vue/dist/rules/require-prop-type-constructor.js'
-import vueRule203 from 'eslint-plugin-vue/dist/rules/require-prop-types.js'
-import vueRule204 from 'eslint-plugin-vue/dist/rules/require-render-return.js'
-import vueRule205 from 'eslint-plugin-vue/dist/rules/require-slots-as-functions.js'
-import vueRule206 from 'eslint-plugin-vue/dist/rules/require-toggle-inside-transition.js'
-import vueRule207 from 'eslint-plugin-vue/dist/rules/require-typed-object-prop.js'
-import vueRule208 from 'eslint-plugin-vue/dist/rules/require-typed-ref.js'
-import vueRule209 from 'eslint-plugin-vue/dist/rules/require-v-for-key.js'
-import vueRule210 from 'eslint-plugin-vue/dist/rules/require-valid-default-prop.js'
-import vueRule211 from 'eslint-plugin-vue/dist/rules/restricted-component-names.js'
-import vueRule212 from 'eslint-plugin-vue/dist/rules/return-in-computed-property.js'
-import vueRule213 from 'eslint-plugin-vue/dist/rules/return-in-emits-validator.js'
-import vueRule214 from 'eslint-plugin-vue/dist/rules/script-indent.js'
-import vueRule215 from 'eslint-plugin-vue/dist/rules/singleline-html-element-content-newline.js'
-import vueRule216 from 'eslint-plugin-vue/dist/rules/slot-name-casing.js'
-import vueRule217 from 'eslint-plugin-vue/dist/rules/sort-keys.js'
-import vueRule218 from 'eslint-plugin-vue/dist/rules/space-in-parens.js'
-import vueRule219 from 'eslint-plugin-vue/dist/rules/space-infix-ops.js'
-import vueRule220 from 'eslint-plugin-vue/dist/rules/space-unary-ops.js'
-import vueRule221 from 'eslint-plugin-vue/dist/rules/static-class-names-order.js'
-import vueRule222 from 'eslint-plugin-vue/dist/rules/template-curly-spacing.js'
-import vueRule223 from 'eslint-plugin-vue/dist/rules/this-in-template.js'
-import vueRule224 from 'eslint-plugin-vue/dist/rules/use-v-on-exact.js'
-import vueRule225 from 'eslint-plugin-vue/dist/rules/v-bind-style.js'
-import vueRule226 from 'eslint-plugin-vue/dist/rules/v-for-delimiter-style.js'
-import vueRule227 from 'eslint-plugin-vue/dist/rules/v-if-else-key.js'
-import vueRule228 from 'eslint-plugin-vue/dist/rules/v-on-event-hyphenation.js'
-import vueRule229 from 'eslint-plugin-vue/dist/rules/v-on-handler-style.js'
-import vueRule230 from 'eslint-plugin-vue/dist/rules/v-on-style.js'
-import vueRule231 from 'eslint-plugin-vue/dist/rules/v-slot-style.js'
-import vueRule232 from 'eslint-plugin-vue/dist/rules/valid-attribute-name.js'
-import vueRule233 from 'eslint-plugin-vue/dist/rules/valid-define-emits.js'
-import vueRule234 from 'eslint-plugin-vue/dist/rules/valid-define-options.js'
-import vueRule235 from 'eslint-plugin-vue/dist/rules/valid-define-props.js'
-import vueRule236 from 'eslint-plugin-vue/dist/rules/valid-model-definition.js'
-import vueRule237 from 'eslint-plugin-vue/dist/rules/valid-next-tick.js'
-import vueRule238 from 'eslint-plugin-vue/dist/rules/valid-template-root.js'
-import vueRule239 from 'eslint-plugin-vue/dist/rules/valid-v-bind.js'
-import vueRule240 from 'eslint-plugin-vue/dist/rules/valid-v-bind-sync.js'
-import vueRule241 from 'eslint-plugin-vue/dist/rules/valid-v-cloak.js'
-import vueRule242 from 'eslint-plugin-vue/dist/rules/valid-v-else.js'
-import vueRule243 from 'eslint-plugin-vue/dist/rules/valid-v-else-if.js'
-import vueRule244 from 'eslint-plugin-vue/dist/rules/valid-v-for.js'
-import vueRule245 from 'eslint-plugin-vue/dist/rules/valid-v-html.js'
-import vueRule246 from 'eslint-plugin-vue/dist/rules/valid-v-if.js'
-import vueRule247 from 'eslint-plugin-vue/dist/rules/valid-v-is.js'
-import vueRule248 from 'eslint-plugin-vue/dist/rules/valid-v-memo.js'
-import vueRule249 from 'eslint-plugin-vue/dist/rules/valid-v-model.js'
-import vueRule250 from 'eslint-plugin-vue/dist/rules/valid-v-on.js'
-import vueRule251 from 'eslint-plugin-vue/dist/rules/valid-v-once.js'
-import vueRule252 from 'eslint-plugin-vue/dist/rules/valid-v-pre.js'
-import vueRule253 from 'eslint-plugin-vue/dist/rules/valid-v-show.js'
-import vueRule254 from 'eslint-plugin-vue/dist/rules/valid-v-slot.js'
-import vueRule255 from 'eslint-plugin-vue/dist/rules/valid-v-text.js'
+import vueRule77 from 'eslint-plugin-vue/dist/rules/no-deprecated-html-elements.js'
+import vueRule78 from 'eslint-plugin-vue/dist/rules/no-deprecated-inline-template.js'
+import vueRule79 from 'eslint-plugin-vue/dist/rules/no-deprecated-model-definition.js'
+import vueRule80 from 'eslint-plugin-vue/dist/rules/no-deprecated-props-default-this.js'
+import vueRule81 from 'eslint-plugin-vue/dist/rules/no-deprecated-router-link-tag-prop.js'
+import vueRule82 from 'eslint-plugin-vue/dist/rules/no-deprecated-scope-attribute.js'
+import vueRule83 from 'eslint-plugin-vue/dist/rules/no-deprecated-slot-attribute.js'
+import vueRule84 from 'eslint-plugin-vue/dist/rules/no-deprecated-slot-scope-attribute.js'
+import vueRule85 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-bind-sync.js'
+import vueRule86 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-is.js'
+import vueRule87 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-on-native-modifier.js'
+import vueRule88 from 'eslint-plugin-vue/dist/rules/no-deprecated-v-on-number-modifiers.js'
+import vueRule89 from 'eslint-plugin-vue/dist/rules/no-deprecated-vue-config-keycodes.js'
+import vueRule90 from 'eslint-plugin-vue/dist/rules/no-dupe-keys.js'
+import vueRule91 from 'eslint-plugin-vue/dist/rules/no-dupe-v-else-if.js'
+import vueRule92 from 'eslint-plugin-vue/dist/rules/no-duplicate-attr-inheritance.js'
+import vueRule93 from 'eslint-plugin-vue/dist/rules/no-duplicate-attributes.js'
+import vueRule94 from 'eslint-plugin-vue/dist/rules/no-duplicate-class-names.js'
+import vueRule95 from 'eslint-plugin-vue/dist/rules/no-empty-component-block.js'
+import vueRule96 from 'eslint-plugin-vue/dist/rules/no-empty-pattern.js'
+import vueRule97 from 'eslint-plugin-vue/dist/rules/no-export-in-script-setup.js'
+import vueRule98 from 'eslint-plugin-vue/dist/rules/no-expose-after-await.js'
+import vueRule99 from 'eslint-plugin-vue/dist/rules/no-extra-parens.js'
+import vueRule100 from 'eslint-plugin-vue/dist/rules/no-implicit-coercion.js'
+import vueRule101 from 'eslint-plugin-vue/dist/rules/no-import-compiler-macros.js'
+import vueRule102 from 'eslint-plugin-vue/dist/rules/no-irregular-whitespace.js'
+import vueRule103 from 'eslint-plugin-vue/dist/rules/no-lifecycle-after-await.js'
+import vueRule104 from 'eslint-plugin-vue/dist/rules/no-literals-in-template.js'
+import vueRule105 from 'eslint-plugin-vue/dist/rules/no-lone-template.js'
+import vueRule106 from 'eslint-plugin-vue/dist/rules/no-loss-of-precision.js'
+import vueRule107 from 'eslint-plugin-vue/dist/rules/no-multi-spaces.js'
+import vueRule108 from 'eslint-plugin-vue/dist/rules/no-multiple-objects-in-class.js'
+import vueRule109 from 'eslint-plugin-vue/dist/rules/no-multiple-slot-args.js'
+import vueRule110 from 'eslint-plugin-vue/dist/rules/no-multiple-template-root.js'
+import vueRule111 from 'eslint-plugin-vue/dist/rules/no-mutating-props.js'
+import vueRule112 from 'eslint-plugin-vue/dist/rules/no-negated-condition.js'
+import vueRule113 from 'eslint-plugin-vue/dist/rules/no-negated-v-if-condition.js'
+import vueRule114 from 'eslint-plugin-vue/dist/rules/no-parsing-error.js'
+import vueRule115 from 'eslint-plugin-vue/dist/rules/no-potential-component-option-typo.js'
+import vueRule116 from 'eslint-plugin-vue/dist/rules/no-props-shadow.js'
+import vueRule117 from 'eslint-plugin-vue/dist/rules/no-ref-as-operand.js'
+import vueRule118 from 'eslint-plugin-vue/dist/rules/no-ref-object-reactivity-loss.js'
+import vueRule119 from 'eslint-plugin-vue/dist/rules/no-required-prop-with-default.js'
+import vueRule120 from 'eslint-plugin-vue/dist/rules/no-reserved-component-names.js'
+import vueRule121 from 'eslint-plugin-vue/dist/rules/no-reserved-keys.js'
+import vueRule122 from 'eslint-plugin-vue/dist/rules/no-reserved-props.js'
+import vueRule123 from 'eslint-plugin-vue/dist/rules/no-restricted-block.js'
+import vueRule124 from 'eslint-plugin-vue/dist/rules/no-restricted-call-after-await.js'
+import vueRule125 from 'eslint-plugin-vue/dist/rules/no-restricted-class.js'
+import vueRule126 from 'eslint-plugin-vue/dist/rules/no-restricted-component-names.js'
+import vueRule127 from 'eslint-plugin-vue/dist/rules/no-restricted-component-options.js'
+import vueRule128 from 'eslint-plugin-vue/dist/rules/no-restricted-custom-event.js'
+import vueRule129 from 'eslint-plugin-vue/dist/rules/no-restricted-html-elements.js'
+import vueRule130 from 'eslint-plugin-vue/dist/rules/no-restricted-props.js'
+import vueRule131 from 'eslint-plugin-vue/dist/rules/no-restricted-static-attribute.js'
+import vueRule132 from 'eslint-plugin-vue/dist/rules/no-restricted-syntax.js'
+import vueRule133 from 'eslint-plugin-vue/dist/rules/no-restricted-v-bind.js'
+import vueRule134 from 'eslint-plugin-vue/dist/rules/no-restricted-v-on.js'
+import vueRule135 from 'eslint-plugin-vue/dist/rules/no-root-v-if.js'
+import vueRule136 from 'eslint-plugin-vue/dist/rules/no-setup-props-reactivity-loss.js'
+import vueRule137 from 'eslint-plugin-vue/dist/rules/no-shadow-native-events.js'
+import vueRule138 from 'eslint-plugin-vue/dist/rules/no-shared-component-data.js'
+import vueRule139 from 'eslint-plugin-vue/dist/rules/no-side-effects-in-computed-properties.js'
+import vueRule140 from 'eslint-plugin-vue/dist/rules/no-spaces-around-equal-signs-in-attribute.js'
+import vueRule141 from 'eslint-plugin-vue/dist/rules/no-sparse-arrays.js'
+import vueRule142 from 'eslint-plugin-vue/dist/rules/no-static-inline-styles.js'
+import vueRule143 from 'eslint-plugin-vue/dist/rules/no-template-key.js'
+import vueRule144 from 'eslint-plugin-vue/dist/rules/no-template-shadow.js'
+import vueRule145 from 'eslint-plugin-vue/dist/rules/no-template-target-blank.js'
+import vueRule146 from 'eslint-plugin-vue/dist/rules/no-textarea-mustache.js'
+import vueRule147 from 'eslint-plugin-vue/dist/rules/no-this-in-before-route-enter.js'
+import vueRule148 from 'eslint-plugin-vue/dist/rules/no-undef-components.js'
+import vueRule149 from 'eslint-plugin-vue/dist/rules/no-undef-directives.js'
+import vueRule150 from 'eslint-plugin-vue/dist/rules/no-undef-properties.js'
+import vueRule151 from 'eslint-plugin-vue/dist/rules/no-unsupported-features.js'
+import vueRule152 from 'eslint-plugin-vue/dist/rules/no-unused-components.js'
+import vueRule153 from 'eslint-plugin-vue/dist/rules/no-unused-emit-declarations.js'
+import vueRule154 from 'eslint-plugin-vue/dist/rules/no-unused-properties.js'
+import vueRule155 from 'eslint-plugin-vue/dist/rules/no-unused-refs.js'
+import vueRule156 from 'eslint-plugin-vue/dist/rules/no-unused-vars.js'
+import vueRule157 from 'eslint-plugin-vue/dist/rules/no-use-computed-property-like-method.js'
+import vueRule158 from 'eslint-plugin-vue/dist/rules/no-use-v-else-with-v-for.js'
+import vueRule159 from 'eslint-plugin-vue/dist/rules/no-use-v-if-with-v-for.js'
+import vueRule160 from 'eslint-plugin-vue/dist/rules/no-useless-concat.js'
+import vueRule161 from 'eslint-plugin-vue/dist/rules/no-useless-mustaches.js'
+import vueRule162 from 'eslint-plugin-vue/dist/rules/no-useless-template-attributes.js'
+import vueRule163 from 'eslint-plugin-vue/dist/rules/no-useless-v-bind.js'
+import vueRule164 from 'eslint-plugin-vue/dist/rules/no-v-for-template-key.js'
+import vueRule165 from 'eslint-plugin-vue/dist/rules/no-v-for-template-key-on-child.js'
+import vueRule166 from 'eslint-plugin-vue/dist/rules/no-v-html.js'
+import vueRule167 from 'eslint-plugin-vue/dist/rules/no-v-model-argument.js'
+import vueRule168 from 'eslint-plugin-vue/dist/rules/no-v-text.js'
+import vueRule169 from 'eslint-plugin-vue/dist/rules/no-v-text-v-html-on-component.js'
+import vueRule170 from 'eslint-plugin-vue/dist/rules/no-watch-after-await.js'
+import vueRule171 from 'eslint-plugin-vue/dist/rules/object-curly-newline.js'
+import vueRule172 from 'eslint-plugin-vue/dist/rules/object-curly-spacing.js'
+import vueRule173 from 'eslint-plugin-vue/dist/rules/object-property-newline.js'
+import vueRule174 from 'eslint-plugin-vue/dist/rules/object-shorthand.js'
+import vueRule175 from 'eslint-plugin-vue/dist/rules/one-component-per-file.js'
+import vueRule176 from 'eslint-plugin-vue/dist/rules/operator-linebreak.js'
+import vueRule177 from 'eslint-plugin-vue/dist/rules/order-in-components.js'
+import vueRule178 from 'eslint-plugin-vue/dist/rules/padding-line-between-blocks.js'
+import vueRule179 from 'eslint-plugin-vue/dist/rules/padding-line-between-tags.js'
+import vueRule180 from 'eslint-plugin-vue/dist/rules/padding-lines-in-component-definition.js'
+import vueRule181 from 'eslint-plugin-vue/dist/rules/prefer-define-options.js'
+import vueRule182 from 'eslint-plugin-vue/dist/rules/prefer-import-from-vue.js'
+import vueRule183 from 'eslint-plugin-vue/dist/rules/prefer-prop-type-boolean-first.js'
+import vueRule184 from 'eslint-plugin-vue/dist/rules/prefer-separate-static-class.js'
+import vueRule185 from 'eslint-plugin-vue/dist/rules/prefer-single-event-payload.js'
+import vueRule186 from 'eslint-plugin-vue/dist/rules/prefer-template.js'
+import vueRule187 from 'eslint-plugin-vue/dist/rules/prefer-true-attribute-shorthand.js'
+import vueRule188 from 'eslint-plugin-vue/dist/rules/prefer-use-template-ref.js'
+import vueRule189 from 'eslint-plugin-vue/dist/rules/prefer-v-model.js'
+import vueRule190 from 'eslint-plugin-vue/dist/rules/prop-name-casing.js'
+import vueRule191 from 'eslint-plugin-vue/dist/rules/quote-props.js'
+import vueRule192 from 'eslint-plugin-vue/dist/rules/require-component-is.js'
+import vueRule193 from 'eslint-plugin-vue/dist/rules/require-default-export.js'
+import vueRule194 from 'eslint-plugin-vue/dist/rules/require-default-prop.js'
+import vueRule195 from 'eslint-plugin-vue/dist/rules/require-direct-export.js'
+import vueRule196 from 'eslint-plugin-vue/dist/rules/require-emit-validator.js'
+import vueRule197 from 'eslint-plugin-vue/dist/rules/require-explicit-emits.js'
+import vueRule198 from 'eslint-plugin-vue/dist/rules/require-explicit-slots.js'
+import vueRule199 from 'eslint-plugin-vue/dist/rules/require-expose.js'
+import vueRule200 from 'eslint-plugin-vue/dist/rules/require-macro-variable-name.js'
+import vueRule201 from 'eslint-plugin-vue/dist/rules/require-name-property.js'
+import vueRule202 from 'eslint-plugin-vue/dist/rules/require-prop-comment.js'
+import vueRule203 from 'eslint-plugin-vue/dist/rules/require-prop-type-constructor.js'
+import vueRule204 from 'eslint-plugin-vue/dist/rules/require-prop-types.js'
+import vueRule205 from 'eslint-plugin-vue/dist/rules/require-render-return.js'
+import vueRule206 from 'eslint-plugin-vue/dist/rules/require-slots-as-functions.js'
+import vueRule207 from 'eslint-plugin-vue/dist/rules/require-toggle-inside-transition.js'
+import vueRule208 from 'eslint-plugin-vue/dist/rules/require-typed-object-prop.js'
+import vueRule209 from 'eslint-plugin-vue/dist/rules/require-typed-ref.js'
+import vueRule210 from 'eslint-plugin-vue/dist/rules/require-v-for-key.js'
+import vueRule211 from 'eslint-plugin-vue/dist/rules/require-valid-default-prop.js'
+import vueRule212 from 'eslint-plugin-vue/dist/rules/restricted-component-names.js'
+import vueRule213 from 'eslint-plugin-vue/dist/rules/return-in-computed-property.js'
+import vueRule214 from 'eslint-plugin-vue/dist/rules/return-in-emits-validator.js'
+import vueRule215 from 'eslint-plugin-vue/dist/rules/script-indent.js'
+import vueRule216 from 'eslint-plugin-vue/dist/rules/singleline-html-element-content-newline.js'
+import vueRule217 from 'eslint-plugin-vue/dist/rules/slot-name-casing.js'
+import vueRule218 from 'eslint-plugin-vue/dist/rules/sort-keys.js'
+import vueRule219 from 'eslint-plugin-vue/dist/rules/space-in-parens.js'
+import vueRule220 from 'eslint-plugin-vue/dist/rules/space-infix-ops.js'
+import vueRule221 from 'eslint-plugin-vue/dist/rules/space-unary-ops.js'
+import vueRule222 from 'eslint-plugin-vue/dist/rules/static-class-names-order.js'
+import vueRule223 from 'eslint-plugin-vue/dist/rules/template-curly-spacing.js'
+import vueRule224 from 'eslint-plugin-vue/dist/rules/this-in-template.js'
+import vueRule225 from 'eslint-plugin-vue/dist/rules/use-v-on-exact.js'
+import vueRule226 from 'eslint-plugin-vue/dist/rules/v-bind-style.js'
+import vueRule227 from 'eslint-plugin-vue/dist/rules/v-for-delimiter-style.js'
+import vueRule228 from 'eslint-plugin-vue/dist/rules/v-if-else-key.js'
+import vueRule229 from 'eslint-plugin-vue/dist/rules/v-on-event-hyphenation.js'
+import vueRule230 from 'eslint-plugin-vue/dist/rules/v-on-handler-style.js'
+import vueRule231 from 'eslint-plugin-vue/dist/rules/v-on-style.js'
+import vueRule232 from 'eslint-plugin-vue/dist/rules/v-slot-style.js'
+import vueRule233 from 'eslint-plugin-vue/dist/rules/valid-attribute-name.js'
+import vueRule234 from 'eslint-plugin-vue/dist/rules/valid-define-emits.js'
+import vueRule235 from 'eslint-plugin-vue/dist/rules/valid-define-options.js'
+import vueRule236 from 'eslint-plugin-vue/dist/rules/valid-define-props.js'
+import vueRule237 from 'eslint-plugin-vue/dist/rules/valid-model-definition.js'
+import vueRule238 from 'eslint-plugin-vue/dist/rules/valid-next-tick.js'
+import vueRule239 from 'eslint-plugin-vue/dist/rules/valid-template-root.js'
+import vueRule240 from 'eslint-plugin-vue/dist/rules/valid-v-bind.js'
+import vueRule241 from 'eslint-plugin-vue/dist/rules/valid-v-bind-sync.js'
+import vueRule242 from 'eslint-plugin-vue/dist/rules/valid-v-cloak.js'
+import vueRule243 from 'eslint-plugin-vue/dist/rules/valid-v-else.js'
+import vueRule244 from 'eslint-plugin-vue/dist/rules/valid-v-else-if.js'
+import vueRule245 from 'eslint-plugin-vue/dist/rules/valid-v-for.js'
+import vueRule246 from 'eslint-plugin-vue/dist/rules/valid-v-html.js'
+import vueRule247 from 'eslint-plugin-vue/dist/rules/valid-v-if.js'
+import vueRule248 from 'eslint-plugin-vue/dist/rules/valid-v-is.js'
+import vueRule249 from 'eslint-plugin-vue/dist/rules/valid-v-memo.js'
+import vueRule250 from 'eslint-plugin-vue/dist/rules/valid-v-model.js'
+import vueRule251 from 'eslint-plugin-vue/dist/rules/valid-v-on.js'
+import vueRule252 from 'eslint-plugin-vue/dist/rules/valid-v-once.js'
+import vueRule253 from 'eslint-plugin-vue/dist/rules/valid-v-pre.js'
+import vueRule254 from 'eslint-plugin-vue/dist/rules/valid-v-show.js'
+import vueRule255 from 'eslint-plugin-vue/dist/rules/valid-v-slot.js'
+import vueRule256 from 'eslint-plugin-vue/dist/rules/valid-v-text.js'
 import vueA11yRule0 from 'eslint-plugin-vuejs-accessibility/dist/rules/alt-text.js'
 import vueA11yRule1 from 'eslint-plugin-vuejs-accessibility/dist/rules/anchor-has-content.js'
 import vueA11yRule2 from 'eslint-plugin-vuejs-accessibility/dist/rules/aria-props.js'
@@ -373,185 +374,186 @@ const group: ResidualGroup = {
         'no-deprecated-filter': unwrapRule(vueRule74),
         'no-deprecated-functional-template': unwrapRule(vueRule75),
         'no-deprecated-html-element-is': unwrapRule(vueRule76),
-        'no-deprecated-inline-template': unwrapRule(vueRule77),
-        'no-deprecated-model-definition': unwrapRule(vueRule78),
-        'no-deprecated-props-default-this': unwrapRule(vueRule79),
-        'no-deprecated-router-link-tag-prop': unwrapRule(vueRule80),
-        'no-deprecated-scope-attribute': unwrapRule(vueRule81),
-        'no-deprecated-slot-attribute': unwrapRule(vueRule82),
-        'no-deprecated-slot-scope-attribute': unwrapRule(vueRule83),
-        'no-deprecated-v-bind-sync': unwrapRule(vueRule84),
-        'no-deprecated-v-is': unwrapRule(vueRule85),
-        'no-deprecated-v-on-native-modifier': unwrapRule(vueRule86),
-        'no-deprecated-v-on-number-modifiers': unwrapRule(vueRule87),
-        'no-deprecated-vue-config-keycodes': unwrapRule(vueRule88),
-        'no-dupe-keys': unwrapRule(vueRule89),
-        'no-dupe-v-else-if': unwrapRule(vueRule90),
-        'no-duplicate-attr-inheritance': unwrapRule(vueRule91),
-        'no-duplicate-attributes': unwrapRule(vueRule92),
-        'no-duplicate-class-names': unwrapRule(vueRule93),
-        'no-empty-component-block': unwrapRule(vueRule94),
-        'no-empty-pattern': unwrapRule(vueRule95),
-        'no-export-in-script-setup': unwrapRule(vueRule96),
-        'no-expose-after-await': unwrapRule(vueRule97),
-        'no-extra-parens': unwrapRule(vueRule98),
-        'no-implicit-coercion': unwrapRule(vueRule99),
-        'no-import-compiler-macros': unwrapRule(vueRule100),
-        'no-irregular-whitespace': unwrapRule(vueRule101),
-        'no-lifecycle-after-await': unwrapRule(vueRule102),
-        'no-literals-in-template': unwrapRule(vueRule103),
-        'no-lone-template': unwrapRule(vueRule104),
-        'no-loss-of-precision': unwrapRule(vueRule105),
-        'no-multi-spaces': unwrapRule(vueRule106),
-        'no-multiple-objects-in-class': unwrapRule(vueRule107),
-        'no-multiple-slot-args': unwrapRule(vueRule108),
-        'no-multiple-template-root': unwrapRule(vueRule109),
-        'no-mutating-props': unwrapRule(vueRule110),
-        'no-negated-condition': unwrapRule(vueRule111),
-        'no-negated-v-if-condition': unwrapRule(vueRule112),
-        'no-parsing-error': unwrapRule(vueRule113),
-        'no-potential-component-option-typo': unwrapRule(vueRule114),
-        'no-props-shadow': unwrapRule(vueRule115),
-        'no-ref-as-operand': unwrapRule(vueRule116),
-        'no-ref-object-reactivity-loss': unwrapRule(vueRule117),
-        'no-required-prop-with-default': unwrapRule(vueRule118),
-        'no-reserved-component-names': unwrapRule(vueRule119),
-        'no-reserved-keys': unwrapRule(vueRule120),
-        'no-reserved-props': unwrapRule(vueRule121),
-        'no-restricted-block': unwrapRule(vueRule122),
-        'no-restricted-call-after-await': unwrapRule(vueRule123),
-        'no-restricted-class': unwrapRule(vueRule124),
-        'no-restricted-component-names': unwrapRule(vueRule125),
-        'no-restricted-component-options': unwrapRule(vueRule126),
-        'no-restricted-custom-event': unwrapRule(vueRule127),
-        'no-restricted-html-elements': unwrapRule(vueRule128),
-        'no-restricted-props': unwrapRule(vueRule129),
-        'no-restricted-static-attribute': unwrapRule(vueRule130),
-        'no-restricted-syntax': unwrapRule(vueRule131),
-        'no-restricted-v-bind': unwrapRule(vueRule132),
-        'no-restricted-v-on': unwrapRule(vueRule133),
-        'no-root-v-if': unwrapRule(vueRule134),
-        'no-setup-props-reactivity-loss': unwrapRule(vueRule135),
-        'no-shadow-native-events': unwrapRule(vueRule136),
-        'no-shared-component-data': unwrapRule(vueRule137),
-        'no-side-effects-in-computed-properties': unwrapRule(vueRule138),
-        'no-spaces-around-equal-signs-in-attribute': unwrapRule(vueRule139),
-        'no-sparse-arrays': unwrapRule(vueRule140),
-        'no-static-inline-styles': unwrapRule(vueRule141),
-        'no-template-key': unwrapRule(vueRule142),
-        'no-template-shadow': unwrapRule(vueRule143),
-        'no-template-target-blank': unwrapRule(vueRule144),
-        'no-textarea-mustache': unwrapRule(vueRule145),
-        'no-this-in-before-route-enter': unwrapRule(vueRule146),
-        'no-undef-components': unwrapRule(vueRule147),
-        'no-undef-directives': unwrapRule(vueRule148),
-        'no-undef-properties': unwrapRule(vueRule149),
-        'no-unsupported-features': unwrapRule(vueRule150),
-        'no-unused-components': unwrapRule(vueRule151),
-        'no-unused-emit-declarations': unwrapRule(vueRule152),
-        'no-unused-properties': unwrapRule(vueRule153),
-        'no-unused-refs': unwrapRule(vueRule154),
-        'no-unused-vars': unwrapRule(vueRule155),
-        'no-use-computed-property-like-method': unwrapRule(vueRule156),
-        'no-use-v-else-with-v-for': unwrapRule(vueRule157),
-        'no-use-v-if-with-v-for': unwrapRule(vueRule158),
-        'no-useless-concat': unwrapRule(vueRule159),
-        'no-useless-mustaches': unwrapRule(vueRule160),
-        'no-useless-template-attributes': unwrapRule(vueRule161),
-        'no-useless-v-bind': unwrapRule(vueRule162),
-        'no-v-for-template-key': unwrapRule(vueRule163),
-        'no-v-for-template-key-on-child': unwrapRule(vueRule164),
-        'no-v-html': unwrapRule(vueRule165),
-        'no-v-model-argument': unwrapRule(vueRule166),
-        'no-v-text': unwrapRule(vueRule167),
-        'no-v-text-v-html-on-component': unwrapRule(vueRule168),
-        'no-watch-after-await': unwrapRule(vueRule169),
-        'object-curly-newline': unwrapRule(vueRule170),
-        'object-curly-spacing': unwrapRule(vueRule171),
-        'object-property-newline': unwrapRule(vueRule172),
-        'object-shorthand': unwrapRule(vueRule173),
-        'one-component-per-file': unwrapRule(vueRule174),
-        'operator-linebreak': unwrapRule(vueRule175),
-        'order-in-components': unwrapRule(vueRule176),
-        'padding-line-between-blocks': unwrapRule(vueRule177),
-        'padding-line-between-tags': unwrapRule(vueRule178),
-        'padding-lines-in-component-definition': unwrapRule(vueRule179),
-        'prefer-define-options': unwrapRule(vueRule180),
-        'prefer-import-from-vue': unwrapRule(vueRule181),
-        'prefer-prop-type-boolean-first': unwrapRule(vueRule182),
-        'prefer-separate-static-class': unwrapRule(vueRule183),
-        'prefer-single-event-payload': unwrapRule(vueRule184),
-        'prefer-template': unwrapRule(vueRule185),
-        'prefer-true-attribute-shorthand': unwrapRule(vueRule186),
-        'prefer-use-template-ref': unwrapRule(vueRule187),
-        'prefer-v-model': unwrapRule(vueRule188),
-        'prop-name-casing': unwrapRule(vueRule189),
-        'quote-props': unwrapRule(vueRule190),
-        'require-component-is': unwrapRule(vueRule191),
-        'require-default-export': unwrapRule(vueRule192),
-        'require-default-prop': unwrapRule(vueRule193),
-        'require-direct-export': unwrapRule(vueRule194),
-        'require-emit-validator': unwrapRule(vueRule195),
-        'require-explicit-emits': unwrapRule(vueRule196),
-        'require-explicit-slots': unwrapRule(vueRule197),
-        'require-expose': unwrapRule(vueRule198),
-        'require-macro-variable-name': unwrapRule(vueRule199),
-        'require-name-property': unwrapRule(vueRule200),
-        'require-prop-comment': unwrapRule(vueRule201),
-        'require-prop-type-constructor': unwrapRule(vueRule202),
-        'require-prop-types': unwrapRule(vueRule203),
-        'require-render-return': unwrapRule(vueRule204),
-        'require-slots-as-functions': unwrapRule(vueRule205),
-        'require-toggle-inside-transition': unwrapRule(vueRule206),
-        'require-typed-object-prop': unwrapRule(vueRule207),
-        'require-typed-ref': unwrapRule(vueRule208),
-        'require-v-for-key': unwrapRule(vueRule209),
-        'require-valid-default-prop': unwrapRule(vueRule210),
-        'restricted-component-names': unwrapRule(vueRule211),
-        'return-in-computed-property': unwrapRule(vueRule212),
-        'return-in-emits-validator': unwrapRule(vueRule213),
-        'script-indent': unwrapRule(vueRule214),
-        'singleline-html-element-content-newline': unwrapRule(vueRule215),
-        'slot-name-casing': unwrapRule(vueRule216),
-        'sort-keys': unwrapRule(vueRule217),
-        'space-in-parens': unwrapRule(vueRule218),
-        'space-infix-ops': unwrapRule(vueRule219),
-        'space-unary-ops': unwrapRule(vueRule220),
-        'static-class-names-order': unwrapRule(vueRule221),
-        'template-curly-spacing': unwrapRule(vueRule222),
-        'this-in-template': unwrapRule(vueRule223),
-        'use-v-on-exact': unwrapRule(vueRule224),
-        'v-bind-style': unwrapRule(vueRule225),
-        'v-for-delimiter-style': unwrapRule(vueRule226),
-        'v-if-else-key': unwrapRule(vueRule227),
-        'v-on-event-hyphenation': unwrapRule(vueRule228),
-        'v-on-handler-style': unwrapRule(vueRule229),
-        'v-on-style': unwrapRule(vueRule230),
-        'v-slot-style': unwrapRule(vueRule231),
-        'valid-attribute-name': unwrapRule(vueRule232),
-        'valid-define-emits': unwrapRule(vueRule233),
-        'valid-define-options': unwrapRule(vueRule234),
-        'valid-define-props': unwrapRule(vueRule235),
-        'valid-model-definition': unwrapRule(vueRule236),
-        'valid-next-tick': unwrapRule(vueRule237),
-        'valid-template-root': unwrapRule(vueRule238),
-        'valid-v-bind': unwrapRule(vueRule239),
-        'valid-v-bind-sync': unwrapRule(vueRule240),
-        'valid-v-cloak': unwrapRule(vueRule241),
-        'valid-v-else': unwrapRule(vueRule242),
-        'valid-v-else-if': unwrapRule(vueRule243),
-        'valid-v-for': unwrapRule(vueRule244),
-        'valid-v-html': unwrapRule(vueRule245),
-        'valid-v-if': unwrapRule(vueRule246),
-        'valid-v-is': unwrapRule(vueRule247),
-        'valid-v-memo': unwrapRule(vueRule248),
-        'valid-v-model': unwrapRule(vueRule249),
-        'valid-v-on': unwrapRule(vueRule250),
-        'valid-v-once': unwrapRule(vueRule251),
-        'valid-v-pre': unwrapRule(vueRule252),
-        'valid-v-show': unwrapRule(vueRule253),
-        'valid-v-slot': unwrapRule(vueRule254),
-        'valid-v-text': unwrapRule(vueRule255),
+        'no-deprecated-html-elements': unwrapRule(vueRule77),
+        'no-deprecated-inline-template': unwrapRule(vueRule78),
+        'no-deprecated-model-definition': unwrapRule(vueRule79),
+        'no-deprecated-props-default-this': unwrapRule(vueRule80),
+        'no-deprecated-router-link-tag-prop': unwrapRule(vueRule81),
+        'no-deprecated-scope-attribute': unwrapRule(vueRule82),
+        'no-deprecated-slot-attribute': unwrapRule(vueRule83),
+        'no-deprecated-slot-scope-attribute': unwrapRule(vueRule84),
+        'no-deprecated-v-bind-sync': unwrapRule(vueRule85),
+        'no-deprecated-v-is': unwrapRule(vueRule86),
+        'no-deprecated-v-on-native-modifier': unwrapRule(vueRule87),
+        'no-deprecated-v-on-number-modifiers': unwrapRule(vueRule88),
+        'no-deprecated-vue-config-keycodes': unwrapRule(vueRule89),
+        'no-dupe-keys': unwrapRule(vueRule90),
+        'no-dupe-v-else-if': unwrapRule(vueRule91),
+        'no-duplicate-attr-inheritance': unwrapRule(vueRule92),
+        'no-duplicate-attributes': unwrapRule(vueRule93),
+        'no-duplicate-class-names': unwrapRule(vueRule94),
+        'no-empty-component-block': unwrapRule(vueRule95),
+        'no-empty-pattern': unwrapRule(vueRule96),
+        'no-export-in-script-setup': unwrapRule(vueRule97),
+        'no-expose-after-await': unwrapRule(vueRule98),
+        'no-extra-parens': unwrapRule(vueRule99),
+        'no-implicit-coercion': unwrapRule(vueRule100),
+        'no-import-compiler-macros': unwrapRule(vueRule101),
+        'no-irregular-whitespace': unwrapRule(vueRule102),
+        'no-lifecycle-after-await': unwrapRule(vueRule103),
+        'no-literals-in-template': unwrapRule(vueRule104),
+        'no-lone-template': unwrapRule(vueRule105),
+        'no-loss-of-precision': unwrapRule(vueRule106),
+        'no-multi-spaces': unwrapRule(vueRule107),
+        'no-multiple-objects-in-class': unwrapRule(vueRule108),
+        'no-multiple-slot-args': unwrapRule(vueRule109),
+        'no-multiple-template-root': unwrapRule(vueRule110),
+        'no-mutating-props': unwrapRule(vueRule111),
+        'no-negated-condition': unwrapRule(vueRule112),
+        'no-negated-v-if-condition': unwrapRule(vueRule113),
+        'no-parsing-error': unwrapRule(vueRule114),
+        'no-potential-component-option-typo': unwrapRule(vueRule115),
+        'no-props-shadow': unwrapRule(vueRule116),
+        'no-ref-as-operand': unwrapRule(vueRule117),
+        'no-ref-object-reactivity-loss': unwrapRule(vueRule118),
+        'no-required-prop-with-default': unwrapRule(vueRule119),
+        'no-reserved-component-names': unwrapRule(vueRule120),
+        'no-reserved-keys': unwrapRule(vueRule121),
+        'no-reserved-props': unwrapRule(vueRule122),
+        'no-restricted-block': unwrapRule(vueRule123),
+        'no-restricted-call-after-await': unwrapRule(vueRule124),
+        'no-restricted-class': unwrapRule(vueRule125),
+        'no-restricted-component-names': unwrapRule(vueRule126),
+        'no-restricted-component-options': unwrapRule(vueRule127),
+        'no-restricted-custom-event': unwrapRule(vueRule128),
+        'no-restricted-html-elements': unwrapRule(vueRule129),
+        'no-restricted-props': unwrapRule(vueRule130),
+        'no-restricted-static-attribute': unwrapRule(vueRule131),
+        'no-restricted-syntax': unwrapRule(vueRule132),
+        'no-restricted-v-bind': unwrapRule(vueRule133),
+        'no-restricted-v-on': unwrapRule(vueRule134),
+        'no-root-v-if': unwrapRule(vueRule135),
+        'no-setup-props-reactivity-loss': unwrapRule(vueRule136),
+        'no-shadow-native-events': unwrapRule(vueRule137),
+        'no-shared-component-data': unwrapRule(vueRule138),
+        'no-side-effects-in-computed-properties': unwrapRule(vueRule139),
+        'no-spaces-around-equal-signs-in-attribute': unwrapRule(vueRule140),
+        'no-sparse-arrays': unwrapRule(vueRule141),
+        'no-static-inline-styles': unwrapRule(vueRule142),
+        'no-template-key': unwrapRule(vueRule143),
+        'no-template-shadow': unwrapRule(vueRule144),
+        'no-template-target-blank': unwrapRule(vueRule145),
+        'no-textarea-mustache': unwrapRule(vueRule146),
+        'no-this-in-before-route-enter': unwrapRule(vueRule147),
+        'no-undef-components': unwrapRule(vueRule148),
+        'no-undef-directives': unwrapRule(vueRule149),
+        'no-undef-properties': unwrapRule(vueRule150),
+        'no-unsupported-features': unwrapRule(vueRule151),
+        'no-unused-components': unwrapRule(vueRule152),
+        'no-unused-emit-declarations': unwrapRule(vueRule153),
+        'no-unused-properties': unwrapRule(vueRule154),
+        'no-unused-refs': unwrapRule(vueRule155),
+        'no-unused-vars': unwrapRule(vueRule156),
+        'no-use-computed-property-like-method': unwrapRule(vueRule157),
+        'no-use-v-else-with-v-for': unwrapRule(vueRule158),
+        'no-use-v-if-with-v-for': unwrapRule(vueRule159),
+        'no-useless-concat': unwrapRule(vueRule160),
+        'no-useless-mustaches': unwrapRule(vueRule161),
+        'no-useless-template-attributes': unwrapRule(vueRule162),
+        'no-useless-v-bind': unwrapRule(vueRule163),
+        'no-v-for-template-key': unwrapRule(vueRule164),
+        'no-v-for-template-key-on-child': unwrapRule(vueRule165),
+        'no-v-html': unwrapRule(vueRule166),
+        'no-v-model-argument': unwrapRule(vueRule167),
+        'no-v-text': unwrapRule(vueRule168),
+        'no-v-text-v-html-on-component': unwrapRule(vueRule169),
+        'no-watch-after-await': unwrapRule(vueRule170),
+        'object-curly-newline': unwrapRule(vueRule171),
+        'object-curly-spacing': unwrapRule(vueRule172),
+        'object-property-newline': unwrapRule(vueRule173),
+        'object-shorthand': unwrapRule(vueRule174),
+        'one-component-per-file': unwrapRule(vueRule175),
+        'operator-linebreak': unwrapRule(vueRule176),
+        'order-in-components': unwrapRule(vueRule177),
+        'padding-line-between-blocks': unwrapRule(vueRule178),
+        'padding-line-between-tags': unwrapRule(vueRule179),
+        'padding-lines-in-component-definition': unwrapRule(vueRule180),
+        'prefer-define-options': unwrapRule(vueRule181),
+        'prefer-import-from-vue': unwrapRule(vueRule182),
+        'prefer-prop-type-boolean-first': unwrapRule(vueRule183),
+        'prefer-separate-static-class': unwrapRule(vueRule184),
+        'prefer-single-event-payload': unwrapRule(vueRule185),
+        'prefer-template': unwrapRule(vueRule186),
+        'prefer-true-attribute-shorthand': unwrapRule(vueRule187),
+        'prefer-use-template-ref': unwrapRule(vueRule188),
+        'prefer-v-model': unwrapRule(vueRule189),
+        'prop-name-casing': unwrapRule(vueRule190),
+        'quote-props': unwrapRule(vueRule191),
+        'require-component-is': unwrapRule(vueRule192),
+        'require-default-export': unwrapRule(vueRule193),
+        'require-default-prop': unwrapRule(vueRule194),
+        'require-direct-export': unwrapRule(vueRule195),
+        'require-emit-validator': unwrapRule(vueRule196),
+        'require-explicit-emits': unwrapRule(vueRule197),
+        'require-explicit-slots': unwrapRule(vueRule198),
+        'require-expose': unwrapRule(vueRule199),
+        'require-macro-variable-name': unwrapRule(vueRule200),
+        'require-name-property': unwrapRule(vueRule201),
+        'require-prop-comment': unwrapRule(vueRule202),
+        'require-prop-type-constructor': unwrapRule(vueRule203),
+        'require-prop-types': unwrapRule(vueRule204),
+        'require-render-return': unwrapRule(vueRule205),
+        'require-slots-as-functions': unwrapRule(vueRule206),
+        'require-toggle-inside-transition': unwrapRule(vueRule207),
+        'require-typed-object-prop': unwrapRule(vueRule208),
+        'require-typed-ref': unwrapRule(vueRule209),
+        'require-v-for-key': unwrapRule(vueRule210),
+        'require-valid-default-prop': unwrapRule(vueRule211),
+        'restricted-component-names': unwrapRule(vueRule212),
+        'return-in-computed-property': unwrapRule(vueRule213),
+        'return-in-emits-validator': unwrapRule(vueRule214),
+        'script-indent': unwrapRule(vueRule215),
+        'singleline-html-element-content-newline': unwrapRule(vueRule216),
+        'slot-name-casing': unwrapRule(vueRule217),
+        'sort-keys': unwrapRule(vueRule218),
+        'space-in-parens': unwrapRule(vueRule219),
+        'space-infix-ops': unwrapRule(vueRule220),
+        'space-unary-ops': unwrapRule(vueRule221),
+        'static-class-names-order': unwrapRule(vueRule222),
+        'template-curly-spacing': unwrapRule(vueRule223),
+        'this-in-template': unwrapRule(vueRule224),
+        'use-v-on-exact': unwrapRule(vueRule225),
+        'v-bind-style': unwrapRule(vueRule226),
+        'v-for-delimiter-style': unwrapRule(vueRule227),
+        'v-if-else-key': unwrapRule(vueRule228),
+        'v-on-event-hyphenation': unwrapRule(vueRule229),
+        'v-on-handler-style': unwrapRule(vueRule230),
+        'v-on-style': unwrapRule(vueRule231),
+        'v-slot-style': unwrapRule(vueRule232),
+        'valid-attribute-name': unwrapRule(vueRule233),
+        'valid-define-emits': unwrapRule(vueRule234),
+        'valid-define-options': unwrapRule(vueRule235),
+        'valid-define-props': unwrapRule(vueRule236),
+        'valid-model-definition': unwrapRule(vueRule237),
+        'valid-next-tick': unwrapRule(vueRule238),
+        'valid-template-root': unwrapRule(vueRule239),
+        'valid-v-bind': unwrapRule(vueRule240),
+        'valid-v-bind-sync': unwrapRule(vueRule241),
+        'valid-v-cloak': unwrapRule(vueRule242),
+        'valid-v-else': unwrapRule(vueRule243),
+        'valid-v-else-if': unwrapRule(vueRule244),
+        'valid-v-for': unwrapRule(vueRule245),
+        'valid-v-html': unwrapRule(vueRule246),
+        'valid-v-if': unwrapRule(vueRule247),
+        'valid-v-is': unwrapRule(vueRule248),
+        'valid-v-memo': unwrapRule(vueRule249),
+        'valid-v-model': unwrapRule(vueRule250),
+        'valid-v-on': unwrapRule(vueRule251),
+        'valid-v-once': unwrapRule(vueRule252),
+        'valid-v-pre': unwrapRule(vueRule253),
+        'valid-v-show': unwrapRule(vueRule254),
+        'valid-v-slot': unwrapRule(vueRule255),
+        'valid-v-text': unwrapRule(vueRule256),
       },
     },
     'vue-a11y': {

@@ -141,7 +141,7 @@ export interface RulePerfectionistSortModulesOptions {
             /**
              * Modifier filters.
              */
-            modifiers?: Array<'async' | 'declare' | 'decorated' | 'default' | 'export'>
+            modifiers?: Array<'arrow' | 'async' | 'declare' | 'decorated' | 'default' | 'export'>
             /**
              * Selector filter.
              */
@@ -211,7 +211,7 @@ export interface RulePerfectionistSortModulesOptions {
             /**
              * Modifier filters.
              */
-            modifiers?: Array<'async' | 'declare' | 'decorated' | 'default' | 'export'>
+            modifiers?: Array<'arrow' | 'async' | 'declare' | 'decorated' | 'default' | 'export'>
             /**
              * Selector filter.
              */
@@ -323,7 +323,7 @@ export interface RulePerfectionistSortModulesOptions {
         /**
          * Modifier filters.
          */
-        modifiers?: Array<'async' | 'declare' | 'decorated' | 'default' | 'export'>
+        modifiers?: Array<'arrow' | 'async' | 'declare' | 'decorated' | 'default' | 'export'>
         /**
          * Selector filter.
          */
@@ -419,6 +419,10 @@ export interface RulePerfectionistSortModulesOptions {
    * Specifies the node types to analyze as module blocks, in addition to the built-in ones.
    */
   additionalModuleBlockTypes?: string[]
+  /**
+   * Enables sorting of arrow functions declared with const.
+   */
+  sortArrowFunctions?: boolean
   /**
    * Enables experimental dependency detection for sorting rules that support it.
    */

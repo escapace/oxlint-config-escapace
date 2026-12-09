@@ -5,5 +5,5 @@
  * https://eslint.vuejs.org/rules/v-on-handler-style.html
  */
 export type RuleVueVOnHandlerStylePrimaryOptions =
-  | ['method', 'inline-function' | 'inline']
+  | ['inline' | 'method', 'inline-function' | 'inline']
   | ('inline-function' | 'inline')

@@ -39,6 +39,7 @@ export const rulesVueIncluded: RuleTableInput = {
   'vue/no-boolean-default': ['error', 'default-false'],
   'vue/no-content-outside-block': 'error',
   'vue/no-define-model-default': 'error',
+  'vue/no-deprecated-html-elements': 'error',
   'vue/no-empty-component-block': 'error',
   'vue/no-loss-of-precision': 'error',
   'vue/no-props-shadow': 'error',

@@ -4,10 +4,8 @@
  *
  * https://eslint.style/rules/quotes
  */
-export type RuleStylisticQuotesSecondaryOptions =
-  | 'avoid-escape'
-  | {
-      allowTemplateLiterals?: boolean | ('always' | 'avoidEscape' | 'never')
-      avoidEscape?: boolean
-      ignoreStringLiterals?: boolean
-    }
+export interface RuleStylisticQuotesSecondaryOptions {
+  allowTemplateLiterals?: 'always' | 'avoidEscape' | 'never'
+  avoidEscape?: boolean
+  ignoreStringLiterals?: boolean
+}

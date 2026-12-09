@@ -24,6 +24,7 @@ export interface RuleStylisticIndentSecondaryOptions {
   ignoreComments?: boolean
   ignoredNodes?: string[]
   ImportDeclaration?: number | ('first' | 'off')
+  jsx?: number | 'half'
   MemberExpression?: number | 'off'
   ObjectExpression?: number | ('first' | 'off')
   offsetTernaryExpressions?:
@@ -33,7 +34,6 @@ export interface RuleStylisticIndentSecondaryOptions {
         CallExpression?: boolean
         NewExpression?: boolean
       }
-  offsetTernaryExpressionsOffsetCallExpressions?: boolean
   outerIIFEBody?: number | 'off'
   StaticBlock?: {
     body?: number

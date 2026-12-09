@@ -5,6 +5,7 @@
  * https://eslint.style/rules/space-infix-ops
  */
 export interface RuleStylisticSpaceInfixOpsOptions {
+  ignoreOperators?: string[]
   ignoreTypes?: boolean
   int32Hint?: boolean
 }

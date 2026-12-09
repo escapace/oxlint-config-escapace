@@ -22,34 +22,33 @@
       "entryPointRole": "support",
       "entryPoints": ["scripts/codegen*.ts"],
       "name": "maintenance-codegen",
-      "toolingDependencies": ["json-schema-to-typescript", "@typescript-eslint/utils", "ajv"]
+      "toolingDependencies": [
+        "@eslint/js",
+        "@typescript-eslint/utils",
+        "ajv",
+        "eslint-config-prettier",
+        "json-schema-to-typescript"
+      ]
     }
   ],
   "health": {
     "ignore": ["src/configuration/**", "src/generated/**"]
   },
+  "ignoreBinaries": ["ncu"],
   "ignoreDependencies": [
-    "@astrojs/compiler-rs",
-    "@eslint/css-tree",
     "@microsoft/tsdoc*",
     "@stylistic/*",
     "@typescript-eslint/eslint-plugin",
     "@typescript-eslint/parser",
     "@typescript-eslint/rule-tester",
     "@typescript-eslint/scope-manager",
-    "@typescript-eslint/utils",
     "astro-eslint-parser",
     "es-toolkit",
-    "eslint",
     "eslint-plugin-*",
     "ignore",
     "jsonc-eslint-parser",
-    "oxlint",
-    "oxlint-config-escapace",
-    "oxlint-tsgolint",
     "semver",
     "trigram-utils",
-    "typescript",
     "vue-eslint-parser"
   ],
   "ignoreExportsUsedInFile": {

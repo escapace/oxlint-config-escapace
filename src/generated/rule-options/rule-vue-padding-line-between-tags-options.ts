@@ -8,4 +8,5 @@ export type RuleVuePaddingLineBetweenTagsOptions = Array<{
   blankLine: 'always' | 'consistent' | 'never'
   next: string
   prev: string
+  betweenConditionalTags?: boolean
 }>

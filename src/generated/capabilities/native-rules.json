@@ -308,7 +308,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "id": "eslint/no-array-constructor",
     "scope": "eslint",
     "typeAware": false,
@@ -470,7 +470,7 @@
   {
     "category": "restriction",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "eslint/no-div-regex",
     "scope": "eslint",
     "typeAware": false,
@@ -668,7 +668,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "id": "eslint/no-implicit-coercion",
     "scope": "eslint",
     "typeAware": false,
@@ -884,7 +884,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "eslint/no-new-wrappers",
     "scope": "eslint",
     "typeAware": false,
@@ -974,7 +974,7 @@
   {
     "category": "restriction",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "eslint/no-regex-spaces",
     "scope": "eslint",
     "typeAware": false,
@@ -1226,7 +1226,7 @@
   {
     "category": "correctness",
     "default": true,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "eslint/no-unsafe-negation",
     "scope": "eslint",
     "typeAware": false,
@@ -1352,7 +1352,7 @@
   {
     "category": "correctness",
     "default": true,
-    "fix": "fixable_fix",
+    "fix": "fixable_dangerous_suggestion",
     "id": "eslint/no-useless-escape",
     "scope": "eslint",
     "typeAware": false,
@@ -1505,7 +1505,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_safe_fix_or_suggestion",
     "id": "eslint/prefer-object-spread",
     "scope": "eslint",
     "typeAware": false,
@@ -1658,7 +1658,7 @@
   {
     "category": "correctness",
     "default": true,
-    "fix": "conditional_fix",
+    "fix": "conditional_suggestion",
     "id": "eslint/valid-typeof",
     "scope": "eslint",
     "typeAware": false,
@@ -2216,7 +2216,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "jest/no-unneeded-async-expect-function",
     "scope": "jest",
     "typeAware": false,
@@ -2244,6 +2244,60 @@
     "category": "style",
     "default": false,
     "fix": "fixable_fix",
+    "id": "jest/padding-around-after-each-blocks",
+    "scope": "jest",
+    "typeAware": false,
+    "value": "padding-around-after-each-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "jest/padding-around-all",
+    "scope": "jest",
+    "typeAware": false,
+    "value": "padding-around-all"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "jest/padding-around-before-all-blocks",
+    "scope": "jest",
+    "typeAware": false,
+    "value": "padding-around-before-all-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "jest/padding-around-before-each-blocks",
+    "scope": "jest",
+    "typeAware": false,
+    "value": "padding-around-before-each-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "jest/padding-around-describe-blocks",
+    "scope": "jest",
+    "typeAware": false,
+    "value": "padding-around-describe-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "jest/padding-around-expect-groups",
+    "scope": "jest",
+    "typeAware": false,
+    "value": "padding-around-expect-groups"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
     "id": "jest/padding-around-test-blocks",
     "scope": "jest",
     "typeAware": false,
@@ -2252,7 +2306,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "jest/prefer-called-with",
     "scope": "jest",
     "typeAware": false,
@@ -2405,7 +2459,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "jest/prefer-to-be",
     "scope": "jest",
     "typeAware": false,
@@ -2414,7 +2468,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "jest/prefer-to-contain",
     "scope": "jest",
     "typeAware": false,
@@ -2594,7 +2648,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "pending",
+    "fix": "fixable_fix",
     "id": "jsdoc/require-param-description",
     "scope": "jsdoc",
     "typeAware": false,
@@ -2680,6 +2734,15 @@
     "scope": "jsdoc",
     "typeAware": false,
     "value": "require-returns-type"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "none",
+    "id": "jsdoc/require-template-description",
+    "scope": "jsdoc",
+    "typeAware": false,
+    "value": "require-template-description"
   },
   {
     "category": "style",
@@ -2801,7 +2864,7 @@
   {
     "category": "correctness",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "id": "jsx_a11y/aria-unsupported-elements",
     "scope": "jsx_a11y",
     "typeAware": false,
@@ -2927,7 +2990,7 @@
   {
     "category": "correctness",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "jsx_a11y/no-aria-hidden-on-focusable",
     "scope": "jsx_a11y",
     "typeAware": false,
@@ -3035,7 +3098,7 @@
   {
     "category": "correctness",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "id": "jsx_a11y/scope",
     "scope": "jsx_a11y",
     "typeAware": false,
@@ -3701,7 +3764,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "pending",
+    "fix": "conditional_suggestion",
     "id": "promise/prefer-catch",
     "scope": "promise",
     "typeAware": false,
@@ -3809,7 +3872,7 @@
   {
     "category": "correctness",
     "default": false,
-    "fix": "fixable_dangerous_fix_or_suggestion",
+    "fix": "fixable_dangerous_suggestion",
     "id": "react/exhaustive-deps",
     "scope": "react",
     "typeAware": false,
@@ -4556,7 +4619,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "conditional_fix",
+    "fix": "conditional_suggestion",
     "id": "typescript/ban-ts-comment",
     "scope": "typescript",
     "typeAware": false,
@@ -4601,7 +4664,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "conditional_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "id": "typescript/consistent-indexed-object-style",
     "scope": "typescript",
     "typeAware": false,
@@ -4853,7 +4916,7 @@
   {
     "category": "restriction",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "typescript/no-import-type-side-effects",
     "scope": "typescript",
     "typeAware": false,
@@ -4932,7 +4995,7 @@
     "value": "no-namespace"
   },
   {
-    "category": "restriction",
+    "category": "suspicious",
     "default": false,
     "fix": "fixable_suggestion",
     "id": "typescript/no-non-null-asserted-nullish-coalescing",
@@ -5112,6 +5175,15 @@
     "value": "no-unsafe-call"
   },
   {
+    "category": "suspicious",
+    "default": false,
+    "fix": "none",
+    "id": "typescript/no-unsafe-class-instance-assignment",
+    "scope": "typescript",
+    "typeAware": true,
+    "value": "no-unsafe-class-instance-assignment"
+  },
+  {
     "category": "correctness",
     "default": true,
     "fix": "none",
@@ -5249,7 +5321,7 @@
   {
     "category": "correctness",
     "default": true,
-    "fix": "conditional_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "id": "typescript/prefer-as-const",
     "scope": "typescript",
     "typeAware": false,
@@ -5402,7 +5474,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "typescript/prefer-ts-expect-error",
     "scope": "typescript",
     "typeAware": false,
@@ -5789,7 +5861,7 @@
   {
     "category": "correctness",
     "default": true,
-    "fix": "fixable_suggestion",
+    "fix": "conditional_suggestion",
     "id": "unicorn/no-await-in-promise-methods",
     "scope": "unicorn",
     "typeAware": false,
@@ -6093,7 +6165,7 @@
     "value": "no-useless-collection-argument"
   },
   {
-    "category": "restriction",
+    "category": "suspicious",
     "default": false,
     "fix": "fixable_suggestion",
     "id": "unicorn/no-useless-error-capture-stack-trace",
@@ -6122,7 +6194,7 @@
   {
     "category": "correctness",
     "default": true,
-    "fix": "pending",
+    "fix": "conditional_fix",
     "id": "unicorn/no-useless-length-check",
     "scope": "unicorn",
     "typeAware": false,
@@ -6158,7 +6230,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_dangerous_fix_or_suggestion",
     "id": "unicorn/no-useless-undefined",
     "scope": "unicorn",
     "typeAware": false,
@@ -6437,7 +6509,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_suggestion",
+    "fix": "conditional_suggestion",
     "id": "unicorn/prefer-modern-dom-apis",
     "scope": "unicorn",
     "typeAware": false,
@@ -6527,7 +6599,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_fix",
     "id": "unicorn/prefer-prototype-methods",
     "scope": "unicorn",
     "typeAware": false,
@@ -6554,7 +6626,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_safe_fix_or_suggestion",
     "id": "unicorn/prefer-regexp-test",
     "scope": "unicorn",
     "typeAware": false,
@@ -6590,7 +6662,7 @@
   {
     "category": "pedantic",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_fix",
     "id": "unicorn/prefer-single-call",
     "scope": "unicorn",
     "typeAware": false,
@@ -7031,7 +7103,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "vitest/no-unneeded-async-expect-function",
     "scope": "vitest",
     "typeAware": false,
@@ -7045,6 +7117,60 @@
     "scope": "vitest",
     "typeAware": false,
     "value": "padding-around-after-all-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "vitest/padding-around-after-each-blocks",
+    "scope": "vitest",
+    "typeAware": false,
+    "value": "padding-around-after-each-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "vitest/padding-around-all",
+    "scope": "vitest",
+    "typeAware": false,
+    "value": "padding-around-all"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "vitest/padding-around-before-all-blocks",
+    "scope": "vitest",
+    "typeAware": false,
+    "value": "padding-around-before-all-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "vitest/padding-around-before-each-blocks",
+    "scope": "vitest",
+    "typeAware": false,
+    "value": "padding-around-before-each-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "vitest/padding-around-describe-blocks",
+    "scope": "vitest",
+    "typeAware": false,
+    "value": "padding-around-describe-blocks"
+  },
+  {
+    "category": "style",
+    "default": false,
+    "fix": "fixable_fix",
+    "id": "vitest/padding-around-expect-groups",
+    "scope": "vitest",
+    "typeAware": false,
+    "value": "padding-around-expect-groups"
   },
   {
     "category": "style",
@@ -7085,7 +7211,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "vitest/prefer-called-with",
     "scope": "vitest",
     "typeAware": false,
@@ -7238,7 +7364,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "vitest/prefer-strict-boolean-matchers",
     "scope": "vitest",
     "typeAware": false,
@@ -7256,7 +7382,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "vitest/prefer-to-be",
     "scope": "vitest",
     "typeAware": false,
@@ -7292,7 +7418,7 @@
   {
     "category": "style",
     "default": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "id": "vitest/prefer-to-contain",
     "scope": "vitest",
     "typeAware": false,
@@ -7670,7 +7796,7 @@
   {
     "category": "correctness",
     "default": false,
-    "fix": "pending",
+    "fix": "fixable_suggestion",
     "id": "vue/no-shared-component-data",
     "scope": "vue",
     "typeAware": false,

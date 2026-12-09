@@ -14,6 +14,7 @@ export const rules: RuleTable = {
   'yaml/flow-sequence-bracket-spacing': 'off',
   'yaml/indent': 'off',
   'yaml/key-spacing': 'off',
+  'yaml/max-len': 'off',
   'yaml/no-empty-document': 'error',
   'yaml/no-empty-key': 'error',
   'yaml/no-empty-mapping-value': 'off',

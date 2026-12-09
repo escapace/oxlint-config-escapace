@@ -4,4 +4,4 @@
  *
  * https://eslint.style/rules/eol-last
  */
-export type RuleStylisticEolLastOptions = 'always' | 'never' | 'unix' | 'windows'
+export type RuleStylisticEolLastOptions = 'always' | 'never'

@@ -129,6 +129,7 @@ export const residualConfiguration: ResidualOutput = {
         'vue/no-deprecated-filter': 'error',
         'vue/no-deprecated-functional-template': 'error',
         'vue/no-deprecated-html-element-is': 'error',
+        'vue/no-deprecated-html-elements': 'error',
         'vue/no-deprecated-inline-template': 'error',
         'vue/no-deprecated-router-link-tag-prop': 'error',
         'vue/no-deprecated-scope-attribute': 'error',
@@ -375,6 +376,7 @@ export const residualConfiguration: ResidualOutput = {
         'yaml/flow-sequence-bracket-spacing': 'off',
         'yaml/indent': 'off',
         'yaml/key-spacing': 'off',
+        'yaml/max-len': 'off',
         'yaml/no-empty-document': 'error',
         'yaml/no-empty-key': 'error',
         'yaml/no-empty-mapping-value': 'off',
@@ -1390,6 +1392,6 @@ export const processorMeta: Record<string, { name: string; version: string }> = 
   },
   vue: {
     name: 'escapace/vue',
-    version: '10.12.0',
+    version: '10.13.0',
   },
 }

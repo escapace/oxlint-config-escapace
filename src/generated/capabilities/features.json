@@ -1,5 +1,5 @@
 {
   "languagePlugins": false,
-  "oxlintVersion": "1.90.0",
-  "tsgolintVersion": "7.0.2005"
+  "oxlintVersion": "1.96.0",
+  "tsgolintVersion": "7.0.2009"
 }

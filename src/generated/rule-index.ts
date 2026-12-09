@@ -1912,6 +1912,42 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
+  'jest/padding-around-after-each-blocks': {
+    engine: 'oxlint',
+    engineId: 'jest/padding-around-after-each-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'jest/padding-around-all': {
+    engine: 'oxlint',
+    engineId: 'jest/padding-around-all',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'jest/padding-around-before-all-blocks': {
+    engine: 'oxlint',
+    engineId: 'jest/padding-around-before-all-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'jest/padding-around-before-each-blocks': {
+    engine: 'oxlint',
+    engineId: 'jest/padding-around-before-each-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'jest/padding-around-describe-blocks': {
+    engine: 'oxlint',
+    engineId: 'jest/padding-around-describe-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'jest/padding-around-expect-groups': {
+    engine: 'oxlint',
+    engineId: 'jest/padding-around-expect-groups',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
   'jest/padding-around-test-blocks': {
     engine: 'oxlint',
     engineId: 'jest/padding-around-test-blocks',
@@ -2203,6 +2239,12 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
   'jsdoc/require-returns-type': {
     engine: 'oxlint',
     engineId: 'jsdoc/require-returns-type',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'jsdoc/require-template-description': {
+    engine: 'oxlint',
+    engineId: 'jsdoc/require-template-description',
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
@@ -4501,19 +4543,19 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
   'stylistic/array-bracket-newline': {
     engine: 'oxlint',
     engineId: 'stylistic/array-bracket-newline',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/array-bracket-spacing': {
     engine: 'oxlint',
     engineId: 'stylistic/array-bracket-spacing',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/array-element-newline': {
     engine: 'oxlint',
     engineId: 'stylistic/array-element-newline',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/arrow-parens': {
@@ -4588,16 +4630,10 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
-  'stylistic/exp-list-style': {
-    engine: 'oxlint',
-    engineId: 'stylistic/exp-list-style',
-    languages: ['typescript', 'javascript', 'vue', 'astro'],
-    typeAware: false,
-  },
   'stylistic/function-call-argument-newline': {
     engine: 'oxlint',
     engineId: 'stylistic/function-call-argument-newline',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/function-call-spacing': {
@@ -4609,7 +4645,7 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
   'stylistic/function-paren-newline': {
     engine: 'oxlint',
     engineId: 'stylistic/function-paren-newline',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/generator-star-spacing': {
@@ -4690,12 +4726,6 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
-  'stylistic/jsx-indent': {
-    engine: 'oxlint',
-    engineId: 'stylistic/jsx-indent',
-    languages: ['typescript', 'javascript', 'vue', 'astro'],
-    typeAware: false,
-  },
   'stylistic/jsx-indent-props': {
     engine: 'oxlint',
     engineId: 'stylistic/jsx-indent-props',
@@ -4726,12 +4756,6 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
-  'stylistic/jsx-props-no-multi-spaces': {
-    engine: 'oxlint',
-    engineId: 'stylistic/jsx-props-no-multi-spaces',
-    languages: ['typescript', 'javascript', 'vue', 'astro'],
-    typeAware: false,
-  },
   'stylistic/jsx-quotes': {
     engine: 'oxlint',
     engineId: 'stylistic/jsx-quotes',
@@ -4744,9 +4768,15 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
-  'stylistic/jsx-sort-props': {
+  'stylistic/jsx-shorthand-boolean': {
     engine: 'oxlint',
-    engineId: 'stylistic/jsx-sort-props',
+    engineId: 'stylistic/jsx-shorthand-boolean',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'stylistic/jsx-shorthand-fragment': {
+    engine: 'oxlint',
+    engineId: 'stylistic/jsx-shorthand-fragment',
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
@@ -4796,6 +4826,12 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     engine: 'oxlint',
     engineId: 'stylistic/lines-between-class-members',
     languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'stylistic/list-style': {
+    engine: 'oxlint',
+    engineId: 'stylistic/list-style',
+    languages: ['typescript', 'javascript'],
     typeAware: false,
   },
   'stylistic/max-len': {
@@ -4915,19 +4951,19 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
   'stylistic/object-curly-newline': {
     engine: 'oxlint',
     engineId: 'stylistic/object-curly-newline',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/object-curly-spacing': {
     engine: 'oxlint',
     engineId: 'stylistic/object-curly-spacing',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/object-property-newline': {
     engine: 'oxlint',
     engineId: 'stylistic/object-property-newline',
-    languages: ['typescript', 'javascript'],
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
   'stylistic/one-var-declaration-per-line': {
@@ -5636,6 +5672,12 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     engine: 'oxlint',
     engineId: 'typescript/no-unsafe-call',
     languages: ['typescript', 'javascript'],
+    typeAware: true,
+  },
+  'typescript/no-unsafe-class-instance-assignment': {
+    engine: 'oxlint',
+    engineId: 'typescript/no-unsafe-class-instance-assignment',
+    languages: ['javascript'],
     typeAware: true,
   },
   'typescript/no-unsafe-declaration-merging': {
@@ -6952,6 +6994,42 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript', 'vue', 'astro'],
     typeAware: false,
   },
+  'vitest/padding-around-after-each-blocks': {
+    engine: 'oxlint',
+    engineId: 'vitest/padding-around-after-each-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'vitest/padding-around-all': {
+    engine: 'oxlint',
+    engineId: 'vitest/padding-around-all',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'vitest/padding-around-before-all-blocks': {
+    engine: 'oxlint',
+    engineId: 'vitest/padding-around-before-all-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'vitest/padding-around-before-each-blocks': {
+    engine: 'oxlint',
+    engineId: 'vitest/padding-around-before-each-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'vitest/padding-around-describe-blocks': {
+    engine: 'oxlint',
+    engineId: 'vitest/padding-around-describe-blocks',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
+  'vitest/padding-around-expect-groups': {
+    engine: 'oxlint',
+    engineId: 'vitest/padding-around-expect-groups',
+    languages: ['typescript', 'javascript', 'vue', 'astro'],
+    typeAware: false,
+  },
   'vitest/padding-around-test-blocks': {
     engine: 'oxlint',
     engineId: 'vitest/padding-around-test-blocks',
@@ -7807,6 +7885,12 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
   'vue/no-deprecated-html-element-is': {
     engine: 'eslint',
     engineId: 'vue/no-deprecated-html-element-is',
+    languages: ['vue'],
+    typeAware: false,
+  },
+  'vue/no-deprecated-html-elements': {
+    engine: 'eslint',
+    engineId: 'vue/no-deprecated-html-elements',
     languages: ['vue'],
     typeAware: false,
   },
@@ -8959,6 +9043,12 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
   'yaml/key-spacing': {
     engine: 'eslint',
     engineId: 'yaml/key-spacing',
+    languages: ['yaml'],
+    typeAware: false,
+  },
+  'yaml/max-len': {
+    engine: 'eslint',
+    engineId: 'yaml/max-len',
     languages: ['yaml'],
     typeAware: false,
   },
