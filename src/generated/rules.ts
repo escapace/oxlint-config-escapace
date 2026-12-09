@@ -34,6 +34,7 @@ import type { RuleDeMorganNoNegatedDisjunctionOptions } from './rule-options/rul
 import type { RuleDependBanDependenciesOptions } from './rule-options/rule-depend-ban-dependencies-options.ts'
 import type { RuleEscapaceNameReplacementsOptions } from './rule-options/rule-escapace-name-replacements-options.ts'
 import type { RuleEscapaceNamingConventionOptions } from './rule-options/rule-escapace-naming-convention-options.ts'
+import type { RuleEscapaceRelativeImportExtensionsOptions } from './rule-options/rule-escapace-relative-import-extensions-options.ts'
 import type { RuleJsonArrayBracketNewlineOptions } from './rule-options/rule-json-array-bracket-newline-options.ts'
 import type { RuleJsonArrayBracketSpacingPrimaryOptions } from './rule-options/rule-json-array-bracket-spacing-primary-options.ts'
 import type { RuleJsonArrayBracketSpacingSecondaryOptions } from './rule-options/rule-json-array-bracket-spacing-secondary-options.ts'
@@ -854,6 +855,12 @@ export interface Rules extends Partial<Record<string, RuleEntryInput>> {
    * disable comments for the rules oxlint runs must be oxlint disable comments oxlint ignores eslint disable ones
    */
   'escapace/no-eslint-directives'?: RuleEntryInput<[]>
+  /**
+   * relative imports must name the file typescript resolves them to
+   */
+  'escapace/relative-import-extensions'?: RuleEntryInput<
+    [RuleEscapaceRelativeImportExtensionsOptions?]
+  >
   'eslint/accessor-pairs'?: NativeRuleEntryInput<NativeRules['accessor-pairs']>
   'eslint/array-callback-return'?: NativeRuleEntryInput<NativeRules['array-callback-return']>
   'eslint/arrow-body-style'?: NativeRuleEntryInput<NativeRules['arrow-body-style']>

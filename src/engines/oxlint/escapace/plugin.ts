@@ -1,7 +1,7 @@
 /*
  * The `escapace` Oxlint plugin: the organisation's naming policy as two rules
  * under one name, since Oxlint reserves the `typescript` and `unicorn` plugin
- * names, and the rule that keeps disable comments in Oxlint's lane.
+ * names, and two rules of this package's own.
  *
  * - `naming-convention`: typescript-eslint's rule, vendored without TypeScript
  *   (src/vendor/naming-convention), so Oxlint never loads a type checker for it.
@@ -11,6 +11,8 @@
  *   miss them.
  * - `no-eslint-directives`: `eslint-disable` comments where Oxlint reads only
  *   `oxlint-disable` ones.
+ * - `relative-import-extensions`: relative imports name the file TypeScript
+ *   resolves them to (`./b.ts`, `./dir/index.ts`).
  */
 import path from 'node:path'
 import type { ESLint, Rule } from 'eslint'
@@ -19,6 +21,7 @@ import namingConvention from '../../../vendor/naming-convention/index.ts'
 import { inherit } from '../../../utilities/inherit.ts'
 import { withPresetNameReplacements } from '../../../utilities/preset-name-replacements.ts'
 import { noEslintDirectives } from './no-eslint-directives.ts'
+import { relativeImportExtensions } from './relative-import-extensions.ts'
 
 const withoutTemplateFixes = (upstream: Rule.RuleModule): Rule.RuleModule => ({
   ...upstream,
@@ -57,6 +60,7 @@ export const createEscapacePlugin = (nameReplacements: Rule.RuleModule): ESLint.
       // oxlint-disable-next-line typescript/no-unsafe-type-assertion
       'naming-convention': namingConvention as unknown as Rule.RuleModule,
       'no-eslint-directives': noEslintDirectives,
+      'relative-import-extensions': relativeImportExtensions,
     },
   }
 }

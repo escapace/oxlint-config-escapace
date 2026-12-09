@@ -35,6 +35,12 @@ export const rules: RuleTable = {
     },
   ],
   'escapace/no-eslint-directives': 'error',
+  'escapace/relative-import-extensions': [
+    'error',
+    {
+      extension: 'ts',
+    },
+  ],
   'eslint/accessor-pairs': [
     'error',
     {

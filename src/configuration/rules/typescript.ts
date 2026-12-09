@@ -67,6 +67,7 @@ export const rulesTypescriptIncluded: RuleTableInput = {
   'escapace/name-replacements': 'error',
   'escapace/naming-convention': ['error', { format: ['camelCase', 'PascalCase', 'UPPER_CASE'], leadingUnderscore: 'allowSingleOrDouble', selector: 'variableLike', trailingUnderscore: 'allowSingleOrDouble' }],
   'escapace/no-eslint-directives': 'error',
+  'escapace/relative-import-extensions': ['error', { extension: 'ts' }],
   // `x | 0`, `~~x` and `1 << 0` are int32 conversions and flag bits, not truncation:
   // `NaN | 0` is 0 and `Math.trunc(NaN)` is NaN
   'math/prefer-math-trunc': ['error', { reportBitwise: false }],
@@ -341,6 +342,9 @@ export const rulesTypescriptIncluded: RuleTableInput = {
 
 /** What JavaScript files change relative to the TypeScript table (the type-aware rules are removed by routing). */
 export const rulesJavascriptIncluded: RuleTableInput = {
+  // a JavaScript file cannot import a TypeScript source once published, and its own imports are
+  // Node's or a bundler's to resolve
+  'escapace/relative-import-extensions': 'off',
   // typescript-eslint turns these on for TypeScript files only
   'no-var': 'error',
   'prefer-rest-params': 'error',

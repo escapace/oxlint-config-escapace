@@ -27,6 +27,7 @@ export const rules: RuleTable = {
   'escapace/name-replacements': 'error',
   'escapace/naming-convention': 'off',
   'escapace/no-eslint-directives': 'error',
+  'escapace/relative-import-extensions': 'off',
   'eslint/accessor-pairs': [
     'error',
     {

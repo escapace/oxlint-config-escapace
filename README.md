@@ -7,6 +7,7 @@ The shared lint configuration for escapace projects. [Oxlint](https://oxc.rs/doc
 - Node.js 22.18 or later.
 - Oxlint 1.90 or later, oxlint-tsgolint 7.0.2005 or later and ESLint 10.
 - For type-aware rules, a `tsconfig.json` that TypeScript 7 accepts.
+- For TypeScript, imports of `.ts` files allowed: `allowImportingTsExtensions` with `noEmit` or `emitDeclarationOnly`, or `rewriteRelativeImportExtensions` when `tsc` emits JavaScript. Without either, see [relative imports](#configure).
 - For Astro, Astro 7.3 or later, which installs the compiler ESLint parses templates with. With an older Astro, add `@astrojs/compiler-rs` 0.4 or 0.5.
 
 ## Set up
@@ -88,6 +89,14 @@ A `files` option replaces the default files.
 **Rules.** Name rules as Oxlint does, such as `typescript/no-unused-vars`; ESLint names such as `@typescript-eslint/no-unused-vars` work too. Set each rule in the config file of the engine that runs it, `vitest/*` rules in `vitest.rules` and `vue/*` rules in `vue.rules`. To use an Oxlint plugin this package leaves off, such as `react`, set its rules in an `overrides` entry. A misplaced or unknown rule makes the config fail with a message that says where it belongs.
 
 Two rules replace their ESLint counterparts: `escapace/naming-convention` replaces `@typescript-eslint/naming-convention` (without the `types` option), and `escapace/name-replacements` replaces `unicorn/prevent-abbreviations`. Disable comments need the new names.
+
+**Relative imports.** In TypeScript files and the scripts of Vue and Astro components, `escapace/relative-import-extensions` makes a relative import name the file TypeScript resolves it to, and `esclint --fix` writes it:
+
+- `./b` and `./b.js` become `./b.ts` when `b.ts` is the source, and `./dir` becomes `./dir/index.ts`.
+- A declaration file is named by its runtime extension: `./types.js` for `types.d.ts`.
+- A real `.js` file, `.json` or other file keeps its own extension, and an import that resolves to nothing is left to TypeScript.
+
+A project that can't import `.ts` files sets `'escapace/relative-import-extensions': ['error', { extension: 'js' }]` to name TypeScript sources `./b.js` instead. JavaScript files aren't checked. So that editors write new imports the same way, set TypeScript's `importModuleSpecifierEnding` preference to `js`, which writes `.ts` when `.ts` imports are allowed.
 
 **Ignored files.** Besides build output, dependencies and generated files, `esclint` skips what `.gitignore`, `.lintignore` and `ignorePatterns` list, even when you name the file.
 

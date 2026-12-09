@@ -685,6 +685,54 @@ describe('esclint fourth review scenarios', { timeout: 60_000 }, () => {
 const vueWith = (script: string): string =>
   `<script setup lang="ts">\nconst items = [1, 2]\n${script}\n</script>\n\n<template>\n  <div v-for="item in items" :key="item">{{ item }}</div>\n</template>\n`
 
+describe('relative import extensions', { timeout: 60_000 }, () => {
+  // Oxlint facts the rule relies on: a JS plugin sees every import form, `TSImportType` carries
+  // its path in `source`, `context.filename` is absolute, and the plugin can stat the file system
+  it('names the resolved file in every import form with --fix, and leaves JavaScript files alone', () => {
+    const imports = [
+      "import { value } from './value'",
+      "export * from './value'",
+      "export { nested } from './nested'",
+      "export type Value = import('./value').Value",
+      "declare module './value' { interface Augmented { b: 2 } }",
+      'export const lazy = async () => await import(`./value`)',
+      "import data from './data.json' with { type: 'json' }",
+      "import { legacy } from './legacy.js'",
+      "import { source } from './source.js'",
+      'export const used = [value, data, legacy, source]',
+      '',
+    ].join('\n')
+    const directory = scenario('oxlint-only', 'relative-imports', {
+      'src/data.json': '{}\n',
+      'src/imports.ts': imports,
+      'src/legacy.js': 'export const legacy = 1\n',
+      'src/nested/index.ts': 'export const nested = 1\n',
+      'src/script.js': "import { value } from './value'\nexport const copy = value\n",
+      'src/source.ts': 'export const source = 1\n',
+      'src/value.ts':
+        'export const value = 1\nexport type Value = number\nexport interface Augmented { a: 1 }\n',
+    })
+    const rule = 'escapace(relative-import-extensions)'
+    const before = codes(esclint(directory, '--format', 'json', 'src/imports.ts', 'src/script.js'))
+    expect(before.filter((entry) => entry === `src/imports.ts:${rule}`)).toHaveLength(7)
+    expect(before).not.toContain(`src/script.js:${rule}`)
+
+    esclint(directory, '--fix', 'src/imports.ts')
+    expect(readFileSync(path.join(directory, 'src/imports.ts'), 'utf8')).toBe(
+      imports
+        .replaceAll("'./value'", "'./value.ts'")
+        .replace("'./nested'", "'./nested/index.ts'")
+        .replace('`./value`', '`./value.ts`')
+        .replace("'./source.js'", "'./source.ts'"),
+    )
+    expect(
+      codes(esclint(directory, '--format', 'json', 'src/imports.ts')).filter((entry) =>
+        entry.endsWith(rule),
+      ),
+    ).toEqual([])
+  })
+})
+
 describe('disable comment lanes', { timeout: 60_000 }, () => {
   it('ignores eslint-disable comments in TypeScript and renames them with --fix', () => {
     const directory = scenario('oxlint-only', 'lanes', {

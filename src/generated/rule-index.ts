@@ -412,6 +412,12 @@ export const ruleIndex: Record<string, RuleIndexEntry> = {
     languages: ['typescript', 'javascript'],
     typeAware: false,
   },
+  'escapace/relative-import-extensions': {
+    engine: 'oxlint',
+    engineId: 'escapace/relative-import-extensions',
+    languages: ['typescript', 'javascript'],
+    typeAware: false,
+  },
   'eslint/accessor-pairs': {
     engine: 'oxlint',
     engineId: 'eslint/accessor-pairs',

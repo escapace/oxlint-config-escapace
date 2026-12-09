@@ -119,6 +119,7 @@ export const oxlintConfiguration: OxlintConfiguration = {
       name: 'javascript',
       rules: {
         'escapace/naming-convention': 'off',
+        'escapace/relative-import-extensions': 'off',
         'eslint/getter-return': 'error',
         'eslint/no-class-assign': 'error',
         'eslint/no-dupe-class-members': 'error',
@@ -279,6 +280,12 @@ export const oxlintConfiguration: OxlintConfiguration = {
       },
     ],
     'escapace/no-eslint-directives': 'error',
+    'escapace/relative-import-extensions': [
+      'error',
+      {
+        extension: 'ts',
+      },
+    ],
     'eslint/accessor-pairs': [
       'error',
       {
