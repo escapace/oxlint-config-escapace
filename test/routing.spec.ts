@@ -221,10 +221,23 @@ describe('generated routing', () => {
       const canonical = normalizeRuleKey(id) ?? id
       expect(ruleIndex[canonical]?.engine, id).toBe('oxlint')
     }
+  })
 
-    const shared = ruleIndex['depend/ban-dependencies']
-    expect(shared?.engine).toBe('oxlint')
-    expect(shared?.secondary).toMatchObject({ engine: 'eslint', languages: ['package-json'] })
+  it('runs depend/ban-dependencies only in Oxlint on JavaScript and TypeScript', () => {
+    const id = 'depend/ban-dependencies'
+    expect(ruleIndex[id]).toMatchObject({
+      engine: 'oxlint',
+      languages: ['typescript', 'javascript'],
+    })
+    expect(ruleIndex[id]?.secondary).toBeUndefined()
+    expect(oxlintConfiguration.rules[id]).toEqual([
+      'error',
+      { allowed: ['es-toolkit', 'execa'], presets: ['microutilities', 'preferred'] },
+    ])
+    const manifest = residualConfiguration.languages.find(
+      ({ id: language }) => language === 'package-json',
+    )
+    expect(manifest?.rules).toEqual({ 'json/sort-keys': 'off' })
   })
 })
 

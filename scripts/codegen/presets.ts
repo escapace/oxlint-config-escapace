@@ -7,7 +7,6 @@ import { mapValues, pickBy } from 'es-toolkit/compat'
 import { unavailableReason } from '../../src/capabilities/plugins.ts'
 import { rulesAccessibility } from '../../src/configuration/rules/accessibility.ts'
 import { rulesJsonIncluded } from '../../src/configuration/rules/json.ts'
-import { rulesDepend } from '../../src/configuration/rules/package-json.ts'
 import { rulesTomlIncluded } from '../../src/configuration/rules/toml.ts'
 import {
   rulesJavascriptIncluded,
@@ -165,7 +164,7 @@ export const composeTables = (sources: PresetSources): ComposedTables => {
   )
 
   const vitest = normalizeRules(rulesVitestIncluded)
-  const packageJson = normalizeRules(rulesDepend, { 'json/sort-keys': 'off' })
+  const packageJson = normalizeRules({ 'json/sort-keys': 'off' })
 
   return {
     tables: {

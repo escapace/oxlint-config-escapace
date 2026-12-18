@@ -2,12 +2,5 @@
 import type { RuleTable } from '../../configuration/types.ts'
 
 export const rules: RuleTable = {
-  'depend/ban-dependencies': [
-    'error',
-    {
-      allowed: ['es-toolkit', 'execa'],
-      presets: ['microutilities', 'preferred'],
-    },
-  ],
   'json/sort-keys': 'off',
 }

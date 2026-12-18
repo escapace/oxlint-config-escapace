@@ -70,7 +70,7 @@ export const plugins: readonly PluginCapability[] = [
     namespace: 'depend',
     oxlint: { shim: 'depend' },
     package: 'eslint-plugin-depend',
-    residual: true,
+    residual: false,
   },
   { namespace: 'tsdoc', oxlint: { shim: 'tsdoc' }, package: './src/vendor/tsdoc', residual: false },
   // the organisation's naming policy: typescript-eslint's naming-convention (vendored without

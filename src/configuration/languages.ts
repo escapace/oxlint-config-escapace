@@ -147,7 +147,7 @@ export const languages: readonly LanguageDefinition[] = [
   },
   {
     eslint: {
-      plugins: ['json', 'depend'],
+      plugins: ['json'],
       provider: { kind: 'parser', parser: 'jsonc-eslint-parser' },
     },
     files: ['**/package.json'],

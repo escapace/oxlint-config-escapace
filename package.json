@@ -75,11 +75,11 @@
     "runtime": {
       "name": "node",
       "onFail": "warn",
-      "version": "^24.16.0"
+      "version": "^26.15.1"
     }
   },
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=26"
   },
   "exports": {
     ".": {

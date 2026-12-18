@@ -157,7 +157,7 @@ export interface RuleIndexEntry {
   engineId: string
   languages: LanguageId[]
   typeAware: boolean
-  /** The other engine, when the same rule serves other languages there (depend/ban-dependencies). */
+  /** The other engine, when the same rule serves other languages there. */
   secondary?: { engine: 'eslint' | 'oxlint'; engineId: string; languages: LanguageId[] }
 }
 
@@ -386,7 +386,7 @@ export interface RuleIndexEntry {
   engineId: string
   languages: LanguageId[]
   typeAware: boolean
-  /** The other engine, when the same rule serves other languages there (depend/ban-dependencies). */
+  /** The other engine, when the same rule serves other languages there. */
   secondary?: { engine: 'eslint' | 'oxlint'; engineId: string; languages: LanguageId[] }
 }
 

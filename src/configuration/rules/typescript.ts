@@ -6,7 +6,6 @@
  * decision; the `escapace/*` rules here come from this package's own plugin.
  */
 import type { RuleTableInput } from '../types.ts'
-import { rulesDepend } from './package-json.ts'
 
 /** Rules the baseline deliberately disables, even when a preset or category enables them. */
 const rulesTypescriptDisabled: readonly string[] = [
@@ -43,7 +42,13 @@ const perfectionistOptions = {
 
 // oxfmt-ignore
 export const rulesTypescriptIncluded: RuleTableInput = {
-  ...rulesDepend,
+  'depend/ban-dependencies': [
+    'error',
+    {
+      allowed: ['es-toolkit', 'execa'],
+      presets: ['microutilities', 'preferred'],
+    },
+  ],
   // Oxlint's native `unicorn/prefer-string-starts-ends-with` reports the same cases without a type program
   'baseline-js/use-baseline': [
     'error',

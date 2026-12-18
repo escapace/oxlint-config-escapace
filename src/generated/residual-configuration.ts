@@ -609,19 +609,12 @@ export const residualConfiguration: ResidualOutput = {
     {
       files: ['**/package.json'],
       id: 'package-json',
-      plugins: ['json', 'depend'],
+      plugins: ['json'],
       provider: {
         kind: 'parser',
         parser: 'jsonc-eslint-parser',
       },
       rules: {
-        'depend/ban-dependencies': [
-          'error',
-          {
-            allowed: ['es-toolkit', 'execa'],
-            presets: ['microutilities', 'preferred'],
-          },
-        ],
         'json/sort-keys': 'off',
       },
     },
@@ -1381,7 +1374,7 @@ export const residualConfiguration: ResidualOutput = {
       },
     },
   ],
-  plugins: ['astro', 'depend', 'json', 'toml', 'vue', 'vue-a11y', 'yaml'],
+  plugins: ['astro', 'json', 'toml', 'vue', 'vue-a11y', 'yaml'],
 }
 
 /** Identifies each processor for ESLint's cache and config serialisation, by the package it wraps. */

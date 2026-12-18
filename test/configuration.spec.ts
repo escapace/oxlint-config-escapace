@@ -254,7 +254,7 @@ describe('createEslintConfiguration', () => {
     expect(vue?.rules?.['vue/require-v-for-key']).toBeDefined()
   })
 
-  it('accepts a rule both engines serve, in either file', () => {
+  it('accepts depend/ban-dependencies only in the Oxlint config', () => {
     const cwd = project()
     expect(
       createOxlintConfiguration({ rules: { 'depend/ban-dependencies': 'off' } }, { cwd }).rules?.[
@@ -263,7 +263,7 @@ describe('createEslintConfiguration', () => {
     ).toBe('off')
     expect(() =>
       createEslintConfiguration({ rules: { 'depend/ban-dependencies': 'off' } }, { cwd }),
-    ).not.toThrow()
+    ).toThrow(/oxlint\.config\.ts/)
   })
 
   it('rejects Oxlint rules in the residual file with the file to use', () => {
